@@ -1,0 +1,20 @@
+[{
+  "_id": {
+    "$oid": "6ae5bbb4dff7c28d96559ec5"
+  },
+  "code": "GLOW20",
+  "description": "20% off on GlowMatch",
+  "discountType": "percentage",
+  "discountValue": 20,
+  "minOrderAmount": 500,
+  "maxDiscount": 200,
+  "usageLimit": 100,
+  "usedCount": 0,
+  "startsAt": {
+    "$date": "2026-10-31T00:00:00.000Z"
+  },
+  "expiresAt": {
+    "$date": "2027-12-31T23:59:59.000Z"
+  },
+  "isActive": true
+}]

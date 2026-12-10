@@ -1,0 +1,119 @@
+.beauty-analysis-section {
+  margin-top: 40px;
+  padding-top: 35px;
+  border-top: 1px solid #f0dce2;
+}
+
+.beauty-analysis-heading {
+  text-align: center;
+  max-width: 570px;
+  margin: 0 auto 25px;
+}
+
+.beauty-analysis-heading h2 {
+  font-family: "Playfair Display", serif;
+  font-size: 34px;
+  font-weight: 500;
+}
+
+.beauty-analysis-heading h2 em {
+  color: #b65f72;
+}
+
+.beauty-analysis-heading p {
+  color: #827477;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.beauty-analysis-button {
+  width: 100%;
+  min-height: 50px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  border: none;
+  border-radius: 9px;
+  background: #b65f72;
+  color: white;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.beauty-analysis-button:hover {
+  background: #984b60;
+}
+
+.beauty-analysis-button:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+}
+
+.beauty-spin {
+  animation: beauty-spin 1s linear infinite;
+}
+
+@keyframes beauty-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.beauty-analysis-result {
+  margin-top: 20px;
+  padding: 20px;
+  border: 1px solid #f0dce2;
+  border-radius: 13px;
+  background: #fffafb;
+}
+
+.beauty-analysis-result-title {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 13px;
+  color: #a45b70;
+}
+
+.beauty-analysis-result p {
+  color: #59454b;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.beauty-analysis-result small {
+  display: block;
+  margin-top: 10px;
+  color: #927e84;
+  font-size: 11px;
+  line-height: 1.6;
+}
+
+.beauty-color-palette {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 17px;
+  margin-top: 17px;
+}
+
+.beauty-color-item {
+  display: grid;
+  justify-items: center;
+  gap: 7px;
+}
+
+.beauty-color-swatch {
+  width: 49px;
+  height: 49px;
+  border: 3px solid white;
+  border-radius: 50%;
+  box-shadow: 0 0 0 1px #e8d5dc;
+}
+
+.beauty-color-item small {
+  color: #765662;
+  font-size: 10px;
+}

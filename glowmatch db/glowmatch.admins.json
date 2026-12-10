@@ -1,0 +1,16 @@
+[{
+  "_id": {
+    "$oid": "6addd9b1e65c8b6edc24d69d"
+  },
+  "name": "admin",
+  "email": "admin@gmail.com",
+  "password": "$2b$12$ikgy5Xcu23Zad5mZPzsip.6m28DMkWtrjGi9CtG/FKgcIM5YLWscG",
+  "role": "admin",
+  "createdAt": {
+    "$date": "2026-10-25T10:28:01.465Z"
+  },
+  "updatedAt": {
+    "$date": "2026-10-31T07:16:03.054Z"
+  },
+  "__v": 0
+}]

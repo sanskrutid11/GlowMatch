@@ -1,0 +1,200 @@
+[{
+  "_id": {
+    "$oid": "6adb9e282b26bba6599f83d5"
+  },
+  "name": "Skincare",
+  "slug": "skincare",
+  "tagline": "Active peptide concentrates, cleansers & restorative elixirs",
+  "description": "Dermatologist-developed cleansers, hyaluronic essences, and barrier creams designed to restore cellular vitality and natural radiance.",
+  "image": "https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=800&q=80",
+  "itemCount": 1,
+  "featured": true,
+  "displayOrder": 1,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2026-10-23T17:49:28.789Z"
+  },
+  "updatedAt": {
+    "$date": "2026-10-23T17:56:57.312Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6adb9e282b26bba6599f83d6"
+  },
+  "name": "Makeup",
+  "slug": "makeup",
+  "tagline": "Biometric tone-adaptive base, tints & luminescent powders",
+  "description": "Weightless formulas infused with biometric pigments that intuitively match your precise undertone without ashiness or oxidation.",
+  "image": "https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=800&q=80",
+  "itemCount": 2,
+  "featured": true,
+  "displayOrder": 2,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2026-10-23T17:49:28.790Z"
+  },
+  "updatedAt": {
+    "$date": "2026-10-23T17:49:28.962Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6adb9e282b26bba6599f83d7"
+  },
+  "name": "Haircare",
+  "slug": "haircare",
+  "tagline": "Botanical scalp serums, silk masks & nutritive bond oils",
+  "description": "Silicone-free formulations powered by camellia oil and biotin to nourish hair follicles, prevent breakage, and impart mirror-like gloss.",
+  "image": "https://images.unsplash.com/photo-1527799820374-dcf8d9d4a388?auto=format&fit=crop&w=800&q=80",
+  "itemCount": 1,
+  "featured": true,
+  "displayOrder": 3,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2026-10-23T17:49:28.790Z"
+  },
+  "updatedAt": {
+    "$date": "2026-10-23T17:49:28.987Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6adb9e282b26bba6599f83d8"
+  },
+  "name": "Fragrances",
+  "slug": "fragrances",
+  "tagline": "Artisanal eau de parfums, natural absolutes & roll-ons",
+  "description": "Hypoallergenic, organic botanical extracts crafted in Grasse. Subtle, intimate olfactory symphonies of Damask rose, warm amber, and sandalwood.",
+  "image": "https://images.unsplash.com/photo-1592945403244-b3fbafd7f539?auto=format&fit=crop&w=800&q=80",
+  "itemCount": 1,
+  "featured": true,
+  "displayOrder": 4,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2026-10-23T17:49:28.790Z"
+  },
+  "updatedAt": {
+    "$date": "2026-10-23T17:49:28.996Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6adb9e282b26bba6599f83d9"
+  },
+  "name": "Body Care",
+  "slug": "body-care",
+  "tagline": "Hydrating whipped body butters, washes & shimmer oils",
+  "description": "Rich in squalane, marula butter, and niacinamide to firm, smooth, and impart an all-over luminous body glow.",
+  "image": "https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&w=800&q=80",
+  "itemCount": 1,
+  "featured": true,
+  "displayOrder": 5,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2026-10-23T17:49:28.791Z"
+  },
+  "updatedAt": {
+    "$date": "2026-10-23T17:49:29.031Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6adb9e282b26bba6599f83da"
+  },
+  "name": "Sun Care",
+  "slug": "sun-care",
+  "tagline": "Invisible broad-spectrum SPF drops & antioxidant fluid veils",
+  "description": "Mineral zinc oxide protection that leaves zero white cast, shields against infrared radiation, and preps skin flawlessly for cosmetics.",
+  "image": "https://images.unsplash.com/photo-1598440947619-2c35fc9aa908?auto=format&fit=crop&w=800&q=80",
+  "itemCount": 1,
+  "featured": true,
+  "displayOrder": 6,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2026-10-23T17:49:28.791Z"
+  },
+  "updatedAt": {
+    "$date": "2026-10-23T17:49:29.039Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6adb9e282b26bba6599f83db"
+  },
+  "name": "Face Masks",
+  "slug": "face-masks",
+  "tagline": "Bio-cellulose sheets, clarifying clay & overnight sleeping masks",
+  "description": "Intensive weekly restorative treatments loaded with probiotics and encapsulated vitamins for instant salon-quality facial radiance.",
+  "image": "https://images.unsplash.com/photo-1567928805192-d35d641494b8?auto=format&fit=crop&w=800&q=80",
+  "itemCount": 1,
+  "featured": true,
+  "displayOrder": 7,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2026-10-23T17:49:28.791Z"
+  },
+  "updatedAt": {
+    "$date": "2026-10-23T17:49:29.044Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6adb9e282b26bba6599f83dc"
+  },
+  "name": "Lip Care",
+  "slug": "lip-care",
+  "tagline": "Peptide glaze balms, exfoliating scrubs & overnight nectar",
+  "description": "Ultra-nourishing lip conditioners packed with tripeptides, jojoba, and hyaluronic acid to cushion, smooth lines, and lock in volume.",
+  "image": "https://images.unsplash.com/photo-1586495777744-4413f21062fa?auto=format&fit=crop&w=800&q=80",
+  "itemCount": 1,
+  "featured": true,
+  "displayOrder": 8,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2026-10-23T17:49:28.791Z"
+  },
+  "updatedAt": {
+    "$date": "2026-10-23T17:49:29.049Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6adb9e282b26bba6599f83dd"
+  },
+  "name": "Nail Care",
+  "slug": "nail-care",
+  "tagline": "10-Free breathable lacquers, cuticle elixirs & strengthening serums",
+  "description": "Clean nail lacquers and keratin-infused cuticle conditioning drops that deliver chip-resistant shine while promoting nail plate health.",
+  "image": "https://images.unsplash.com/photo-1632345031435-8727f6897d53?auto=format&fit=crop&w=800&q=80",
+  "itemCount": 1,
+  "featured": true,
+  "displayOrder": 9,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2026-10-23T17:49:28.791Z"
+  },
+  "updatedAt": {
+    "$date": "2026-10-23T17:49:29.057Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6adb9e282b26bba6599f83de"
+  },
+  "name": "Beauty Tools & Accessories",
+  "slug": "beauty-tools-accessories",
+  "tagline": "Vegan buffer brushes, rose quartz rollers & precision sponges",
+  "description": "Artisan makeup brushes, sculpting gua shas, and antimicrobial blending tools engineered for seamless, streak-free cosmetic application.",
+  "image": "https://images.unsplash.com/photo-1512496015851-a90fb38ba796?auto=format&fit=crop&w=800&q=80",
+  "itemCount": 1,
+  "featured": true,
+  "displayOrder": 10,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2026-10-23T17:49:28.791Z"
+  },
+  "updatedAt": {
+    "$date": "2026-10-23T17:49:29.063Z"
+  }
+}]

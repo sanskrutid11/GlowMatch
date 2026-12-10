@@ -1,0 +1,15 @@
+[{
+  "_id": {
+    "$oid": "6ae2259fe48211e68ea3ff15"
+  },
+  "name": "Test Customer",
+  "email": "glowmatch.test@example.com",
+  "password": "$2b$12$QJvPMqiu8i.AnYuUCOiu.OtD1tYE7Z/pR0BOZgp7irrnKOsa9l2Xi",
+  "createdAt": {
+    "$date": "2026-10-28T16:41:03.109Z"
+  },
+  "updatedAt": {
+    "$date": "2026-10-28T16:41:03.109Z"
+  },
+  "__v": 0
+}]

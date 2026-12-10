@@ -1,0 +1,47 @@
+[{
+  "_id": {
+    "$oid": "6ae7564b5181e1521cbaf6c9"
+  },
+  "razorpayOrderId": "order_TuxItuwb5JsfdG",
+  "customerId": {
+    "$oid": "6ae2edde22e0de73fac690a2"
+  },
+  "customer": {
+    "name": "abc",
+    "email": "k@gmail.com",
+    "phone": "9876543459",
+    "address": "pune",
+    "city": "pune",
+    "state": "maharashtra",
+    "postalCode": "867809"
+  },
+  "items": [
+    {
+      "productId": {
+        "$oid": "6adcffecb9a9fae97d1b3a8c"
+      },
+      "name": "Rose Glow Lipstick",
+      "price": 499,
+      "quantity": 4
+    },
+    {
+      "productId": {
+        "$oid": "6adb9e282b26bba6599f83e6"
+      },
+      "name": "Silk Elixir Botanical Bond Hair Oil",
+      "price": 48,
+      "quantity": 1
+    }
+  ],
+  "subtotal": 2044,
+  "deliveryFee": 0,
+  "total": 2044,
+  "status": "Cancelled",
+  "createdAt": {
+    "$date": "2026-10-28T14:08:20.948Z"
+  },
+  "updatedAt": {
+    "$date": "2026-10-31T07:18:34.687Z"
+  },
+  "__v": 0
+}]

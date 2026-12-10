@@ -1,0 +1,25 @@
+[{
+  "_id": {
+    "$oid": "6ae596e30dd79ce4d84d096b"
+  },
+  "product": {
+    "$oid": "6adb9e282b26bba6599f83e6"
+  },
+  "customer": {
+    "$oid": "6ae2edde22e0de73fac690a2"
+  },
+  "order": {
+    "$oid": "6ae30c0eb0d3dd8bc6bd94b3"
+  },
+  "rating": 5,
+  "title": "",
+  "comment": "good product",
+  "status": "Approved",
+  "createdAt": {
+    "$date": "2026-10-31T07:21:07.794Z"
+  },
+  "updatedAt": {
+    "$date": "2026-10-31T07:39:16.120Z"
+  },
+  "__v": 0
+}]

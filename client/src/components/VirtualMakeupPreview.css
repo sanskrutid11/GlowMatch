@@ -1,0 +1,207 @@
+
+.virtual-makeup-section {
+  margin: 40px 0;
+  padding: 30px;
+  background: #fff8fa;
+  border: 1px solid #f1d9e2;
+  border-radius: 18px;
+  color: #49343d;
+}
+
+.virtual-makeup-heading {
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.virtual-makeup-heading > p {
+  color: #bd6d8b;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.virtual-makeup-heading h2 {
+  color: #743e55;
+  margin: 8px 0;
+}
+
+.virtual-makeup-heading span {
+  color: #806b74;
+  font-size: 14px;
+}
+
+.virtual-makeup-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.4fr) minmax(220px, 0.8fr);
+  gap: 25px;
+  align-items: start;
+}
+
+.virtual-makeup-preview {
+  position: relative;
+  width: 100%;
+  min-height: 300px;
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #f8eaf0;
+  border-radius: 14px;
+}
+
+.virtual-makeup-source {
+  display: none;
+}
+
+.virtual-makeup-canvas {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 650px;
+  object-fit: contain;
+}
+
+.virtual-makeup-empty {
+  padding: 35px;
+  text-align: center;
+  color: #8d6576;
+}
+
+.virtual-makeup-controls {
+  display: flex;
+  flex-direction: column;
+  gap: 17px;
+  padding: 20px;
+  background: #fff;
+  border: 1px solid #f1dce4;
+  border-radius: 14px;
+}
+
+.virtual-makeup-controls h3 {
+  margin: 0;
+  color: #743e55;
+}
+
+.virtual-makeup-controls label {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  color: #715d67;
+  font-size: 14px;
+}
+
+.virtual-makeup-controls input[type="color"] {
+  width: 55px;
+  height: 38px;
+  padding: 3px;
+  border: 1px solid #e8cbd7;
+  border-radius: 7px;
+  background: white;
+  cursor: pointer;
+}
+
+.virtual-makeup-controls button {
+  border: none;
+  border-radius: 8px;
+  padding: 12px 16px;
+  background: #bd6d8b;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.virtual-makeup-controls button:hover:not(:disabled) {
+  background: #a65375;
+}
+
+.virtual-makeup-controls button:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.virtual-makeup-controls .virtual-makeup-reset {
+  background: #f8e8ef;
+  color: #914d69;
+}
+
+.virtual-makeup-status {
+  color: #806b74;
+  font-size: 12px;
+  line-height: 1.5;
+  margin: 0;
+}
+
+@media (max-width: 700px) {
+  .virtual-makeup-section {
+    padding: 18px;
+  }
+
+  .virtual-makeup-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .virtual-makeup-preview {
+    min-height: 220px;
+  }
+}
+
+
+/* Virtual Makeup Shade Presets */
+
+.virtual-makeup-presets {
+  margin: 15px 0 20px;
+}
+
+.virtual-makeup-presets p {
+  font-weight: 600;
+  margin-bottom: 10px;
+  color: #75445a;
+}
+
+.virtual-makeup-preset-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.virtual-makeup-presets button {
+  padding: 9px 15px;
+  border: 1px solid #e8b6c8;
+  border-radius: 20px;
+  background: #fff0f5;
+  color: #873c5b;
+  cursor: pointer;
+  text-transform: capitalize;
+  transition: 0.2s ease;
+}
+
+.virtual-makeup-presets button:hover {
+  background: #f5d5e1;
+  transform: translateY(-1px);
+}
+
+.virtual-makeup-presets button:focus-visible {
+  outline: 2px solid #b84d78;
+  outline-offset: 3px;
+}
+
+.virtual-makeup-controls button:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.virtual-makeup-status {
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+}
+
+
+.product-preview-placeholder {
+  padding: 20px;
+  border-radius: 14px;
+  background: #fff0f6;
+  color: #a83268;
+  text-align: center;
+  margin: 16px 0;
+}

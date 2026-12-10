@@ -1,0 +1,46 @@
+[{
+  "_id": {
+    "$oid": "6ae43cd92ed05eb29d9c52c5"
+  },
+  "customer": {
+    "$oid": "6ae2edde22e0de73fac690a2"
+  },
+  "__v": 0,
+  "budget": 2000,
+  "createdAt": {
+    "$date": "2026-10-30T06:44:41.163Z"
+  },
+  "makeupStyle": "Natural",
+  "notes": "",
+  "preferredCategories": [
+    "Lips",
+    "Skincare"
+  ],
+  "skinTone": "Medium",
+  "skinType": "Normal",
+  "undertone": "Warm",
+  "updatedAt": {
+    "$date": "2026-11-09T15:18:18.049Z"
+  },
+  "outfitImage": "/uploads/6ae2edde22e0de73fac690a2/outfit-406d05f5-5438-4add-81c9-b018a426aa15.jpg",
+  "selfieImage": "/uploads/6ae2edde22e0de73fac690a2/selfie-c6007c62-dcab-4d80-9690-ac32b58104f4.webp",
+  "faceAnalysis": {
+    "faceDetected": true,
+    "landmarkCount": 478,
+    "analyzedAt": {
+      "$date": "2026-11-09T15:18:18.049Z"
+    }
+  },
+  "outfitAnalysis": {
+    "dominantColors": [
+      "#C0A0A0",
+      "#C0C0C0",
+      "#C0C0A0",
+      "#A0A080",
+      "#C0A080"
+    ],
+    "analyzedAt": {
+      "$date": "2026-11-09T15:18:18.049Z"
+    }
+  }
+}]

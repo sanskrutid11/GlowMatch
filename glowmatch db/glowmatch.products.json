@@ -1,0 +1,2835 @@
+[{
+  "_id": {
+    "$oid": "6adb9e282b26bba6599f83e2"
+  },
+  "name": "Aura Veil Skin-True Foundation",
+  "slug": "aura-veil-skin-true-foundation",
+  "sku": "GM-PROD-001",
+  "brand": "GlowMatch Luxe",
+  "category": {
+    "$oid": "6adb9e282b26bba6599f83d6"
+  },
+  "categorySlug": "makeup",
+  "tagline": "Adaptive micro-pigment foundation with 24-hr hydration",
+  "description": "A revolutionary serum-infused liquid foundation formulated with biometric pigment spheres that adapt to your exact undertone. Infused with 2% Hyaluronic Acid and Niacinamide for a luminous, second-skin satin finish.",
+  "price": 56,
+  "salePrice": 48,
+  "images": [
+    "https://images.unsplash.com/photo-1631729371254-42c2892f0e6e?auto=format&fit=crop&w=800&q=80",
+    "https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=800&q=80"
+  ],
+  "image": "https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=600&q=80",
+  "hoverImage": "https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=800&q=80",
+  "stock": 25,
+  "isActive": true,
+  "inStock": true,
+  "rating": 4.9,
+  "reviewCount": 428,
+  "badges": [
+    "Bestseller",
+    "Shade-Adaptive",
+    "Clean"
+  ],
+  "shades": [
+    {
+      "name": "110 Warm Porcelain",
+      "hex": "#F7E7DA"
+    },
+    {
+      "name": "130 Neutral Bisque",
+      "hex": "#EED6C4"
+    },
+    {
+      "name": "210 Golden Beige",
+      "hex": "#DEC2A8"
+    },
+    {
+      "name": "320 Honey Sand",
+      "hex": "#CBA786"
+    },
+    {
+      "name": "410 Warm Amber",
+      "hex": "#A87D59"
+    },
+    {
+      "name": "520 Rich Espresso",
+      "hex": "#5E3E2B"
+    }
+  ],
+  "benefits": [
+    "Precision tone-matching technology",
+    "Hydrates for up to 24 hours without settling",
+    "Non-comedogenic, silicone-free formula",
+    "SPF 25 mineral broad-spectrum protection"
+  ],
+  "ingredients": "Water/Aqua, Squalane, Niacinamide, Sodium Hyaluronate, Camellia Sinensis Leaf Extract, Titanium Dioxide, Iron Oxides.",
+  "howToUse": "Dispense 1-2 pumps onto the back of your hand. Gently blend outwards from center of face using fingertips or a dense buffer brush.",
+  "isFeatured": true,
+  "isNewArrival": false,
+  "isTrending": true,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2026-10-23T17:49:28.852Z"
+  },
+  "updatedAt": {
+    "$date": "2026-10-29T18:57:52.963Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6adb9e282b26bba6599f83e3"
+  },
+  "name": "Dew Petal Glass Cheek Balm",
+  "slug": "dew-petal-glass-cheek-balm",
+  "sku": "GM-PROD-002",
+  "brand": "GlowMatch Luxe",
+  "category": {
+    "$oid": "6adb9e282b26bba6599f83d6"
+  },
+  "categorySlug": "makeup",
+  "tagline": "Melting blush balm with a dewy, translucent petal flush",
+  "description": "An ultra-blendable blush balm enriched with rosehip seed oil and squalane. Glides on sheer and builds to a vibrant, lit-from-within blush that never cakes or fades.",
+  "price": 32,
+  "salePrice": null,
+  "images": [
+    "https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=800&q=80",
+    "https://images.unsplash.com/photo-1512496015851-a90fb38ba796?auto=format&fit=crop&w=800&q=80"
+  ],
+  "image": "https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=600&q=80",
+  "hoverImage": "https://images.unsplash.com/photo-1512496015851-a90fb38ba796?auto=format&fit=crop&w=800&q=80",
+  "stock": 30,
+  "isActive": true,
+  "inStock": true,
+  "rating": 4.8,
+  "reviewCount": 265,
+  "badges": [
+    "Award Winner",
+    "Cruelty-Free",
+    "Dewy Finish"
+  ],
+  "shades": [
+    {
+      "name": "Blush Silk",
+      "hex": "#F7E8EC"
+    },
+    {
+      "name": "Peony Glow",
+      "hex": "#E8A5B8"
+    },
+    {
+      "name": "Spiced Terracotta",
+      "hex": "#C86E58"
+    },
+    {
+      "name": "Berry Velvet",
+      "hex": "#873B52"
+    }
+  ],
+  "benefits": [
+    "Gives instant glass-skin radiance",
+    "Multi-use: cheeks, lips, and eyelids",
+    "Infused with antioxidant-rich elderberry"
+  ],
+  "ingredients": "Caprylic/Capric Triglyceride, Ricinus Communis Seed Oil, Rosa Canina Seed Oil, Euphorbia Cerifera Wax.",
+  "howToUse": "Dab with warm fingertips or a stippling brush onto the apples of cheeks and sweep upwards toward the temple.",
+  "isFeatured": true,
+  "isNewArrival": true,
+  "isTrending": true,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2026-10-23T17:49:28.853Z"
+  },
+  "updatedAt": {
+    "$date": "2026-10-29T18:57:52.976Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6adb9e282b26bba6599f83e4"
+  },
+  "name": "Satin Silk Lip Nectar Oil",
+  "slug": "satin-silk-lip-nectar-oil",
+  "sku": "GM-PROD-003",
+  "brand": "GlowMatch Luxe",
+  "category": {
+    "$oid": "6adb9e282b26bba6599f83dc"
+  },
+  "categorySlug": "lip-care",
+  "tagline": "Cushiony peptide lip treatment with cushion shine",
+  "description": "A conditioning hybrid lip oil formulated with biomimetic tripeptides, jojoba, and marula seed oil to visually plump fine lines while providing high-shine, non-sticky hydration.",
+  "price": 30,
+  "salePrice": 26,
+  "images": [
+    "https://images.unsplash.com/photo-1586495777744-4413f21062fa?auto=format&fit=crop&w=800&q=80",
+    "https://images.unsplash.com/photo-1625093742435-6fa192b6fb10?auto=format&fit=crop&w=800&q=80"
+  ],
+  "image": "https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=600&q=80",
+  "hoverImage": "https://images.unsplash.com/photo-1625093742435-6fa192b6fb10?auto=format&fit=crop&w=800&q=80",
+  "stock": 35,
+  "isActive": true,
+  "inStock": true,
+  "rating": 4.9,
+  "reviewCount": 612,
+  "badges": [
+    "Bestseller",
+    "Vegan",
+    "Plumping"
+  ],
+  "shades": [
+    {
+      "name": "Rose Glaze",
+      "hex": "#E7B5BD"
+    },
+    {
+      "name": "Honey Nectar",
+      "hex": "#D69E7B"
+    },
+    {
+      "name": "Wild Cherry",
+      "hex": "#9E324E"
+    },
+    {
+      "name": "Clear Quartz",
+      "hex": "#F9F6F0"
+    }
+  ],
+  "benefits": [
+    "Visibly plumps fine lip lines within 10 minutes",
+    "Deep barrier restoration with 4 plant seed oils",
+    "Delicious subtle Madagascar vanilla bean scent"
+  ],
+  "ingredients": "Hydrogenated Polyisobutene, Simmondsia Chinensis Seed Oil, Palmitoyl Tripeptide-1, Tocopherol.",
+  "howToUse": "Glide applicator directly across bare lips or layer over lip pencil for a mirror-like lacquer finish.",
+  "isFeatured": true,
+  "isNewArrival": false,
+  "isTrending": true,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2026-10-23T17:49:28.853Z"
+  },
+  "updatedAt": {
+    "$date": "2026-10-29T18:57:52.982Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6adb9e282b26bba6599f83e5"
+  },
+  "name": "Celestial Glow Peptide Serum",
+  "slug": "celestial-glow-peptide-serum",
+  "sku": "GM-PROD-004",
+  "brand": "GlowMatch Luxe",
+  "category": {
+    "$oid": "6adb9e282b26bba6599f83d5"
+  },
+  "categorySlug": "skincare",
+  "tagline": "Multi-molecular hyaluronic acid + copper peptide elixir",
+  "description": "An ultra-pure restorative concentrate that restores elasticity, refines skin texture, and enhances lit-from-within luminosity. Fast-absorbing, fragrance-free, dermatologist-verified.",
+  "price": 75,
+  "salePrice": 64,
+  "images": [
+    "https://images.unsplash.com/photo-1620916566398-39f1143ab7be?auto=format&fit=crop&w=800&q=80",
+    "https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=800&q=80"
+  ],
+  "image": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=600&q=80",
+  "hoverImage": "https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=800&q=80",
+  "stock": 40,
+  "isActive": true,
+  "inStock": true,
+  "rating": 5,
+  "reviewCount": 389,
+  "badges": [
+    "Dermatologist Favorite",
+    "Clean Science",
+    "15% OFF"
+  ],
+  "shades": [],
+  "benefits": [
+    "Boosts skin barrier recovery by 72%",
+    "Stimulates natural collagen synthesis",
+    "Preps skin for flawless makeup adherence"
+  ],
+  "ingredients": "Aqua, Copper Tripeptide-1, Niacinamide, Sodium Hyaluronate Cross-polymer, Panthenol, Glycerin.",
+  "howToUse": "Smooth 3-4 drops over freshly cleansed face and neck morning and evening before moisturizer.",
+  "isFeatured": true,
+  "isNewArrival": true,
+  "isTrending": false,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2026-10-23T17:49:28.853Z"
+  },
+  "updatedAt": {
+    "$date": "2026-10-29T18:57:52.989Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6adb9e282b26bba6599f83e6"
+  },
+  "name": "Silk Elixir Botanical Bond Hair Oil",
+  "slug": "silk-elixir-botanical-bond-hair-oil",
+  "sku": "GM-PROD-005",
+  "brand": "GlowMatch Luxe",
+  "category": {
+    "$oid": "6adb9e282b26bba6599f83d7"
+  },
+  "categorySlug": "haircare",
+  "tagline": "Weightless shine & thermal defense with Japanese Tsubaki oil",
+  "description": "A transformative hair oil that seals split ends, tames flyaways, and shields against heat up to 450°F without weighing down strands.",
+  "price": 48,
+  "salePrice": 42,
+  "images": [
+    "https://images.unsplash.com/photo-1527799820374-dcf8d9d4a388?auto=format&fit=crop&w=800&q=80",
+    "https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=800&q=80"
+  ],
+  "image": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=600&q=80",
+  "hoverImage": "https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=800&q=80",
+  "stock": 43,
+  "isActive": true,
+  "inStock": true,
+  "rating": 4.8,
+  "reviewCount": 172,
+  "badges": [
+    "Silicone-Free",
+    "Heat Protectant",
+    "Clean Haircare"
+  ],
+  "shades": [],
+  "benefits": [
+    "Reduces frizz by 84% in high humidity",
+    "Infused with cold-pressed camellia seed oil",
+    "Leaves a glossy, non-greasy satin finish"
+  ],
+  "ingredients": "Camellia Japonica Seed Oil, Squalane, Argania Spinosa Kernel Oil, Tocopherol.",
+  "howToUse": "Warm 2-3 drops in palms and distribute through mid-lengths to ends on damp or dry hair.",
+  "isFeatured": true,
+  "isNewArrival": true,
+  "isTrending": true,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2026-10-23T17:49:28.854Z"
+  },
+  "updatedAt": {
+    "$date": "2026-10-31T07:18:34.681Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6adb9e282b26bba6599f83e7"
+  },
+  "name": "Soleil D’Or Botanical Eau de Parfum",
+  "slug": "soleil-dor-botanical-eau-de-parfum",
+  "sku": "GM-PROD-006",
+  "brand": "GlowMatch Luxe",
+  "category": {
+    "$oid": "6adb9e282b26bba6599f83d8"
+  },
+  "categorySlug": "fragrances",
+  "tagline": "Sun-warmed bergamot, damask rose & creamy sandalwood",
+  "description": "An ethereal, organic fragrance crafted in Grasse. Opens with sparkling citrus and pink pepper, unfurling into velvety Bulgarian rose absolute on an intimate base of vanilla bourbon and white amber.",
+  "price": 98,
+  "salePrice": 88,
+  "images": [
+    "https://images.unsplash.com/photo-1592945403244-b3fbafd7f539?auto=format&fit=crop&w=800&q=80",
+    "https://images.unsplash.com/photo-1547887537-6158d64c35b3?auto=format&fit=crop&w=800&q=80"
+  ],
+  "image": "https://images.unsplash.com/photo-1594035910387-fea47794261f?auto=format&fit=crop&w=600&q=80",
+  "hoverImage": "https://images.unsplash.com/photo-1547887537-6158d64c35b3?auto=format&fit=crop&w=800&q=80",
+  "stock": 50,
+  "isActive": true,
+  "inStock": true,
+  "rating": 4.9,
+  "reviewCount": 147,
+  "badges": [
+    "Limited Edition",
+    "Clean Fragrance",
+    "Cruelty-Free"
+  ],
+  "shades": [],
+  "benefits": [
+    "Hypoallergenic, phthalate-free formulation",
+    "Long-lasting sillage with clean botanical base",
+    "Hand-blown Italian glass flacon"
+  ],
+  "ingredients": "Organic Cane Alcohol, Parfum (Natural Essential Oils), Aqua, Damascena Flower Oil, Santalum Album Oil.",
+  "howToUse": "Mist onto pulse points—wrists, inner elbows, and base of neck. Allow to warm naturally with body heat.",
+  "isFeatured": true,
+  "isNewArrival": true,
+  "isTrending": true,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2026-10-23T17:49:28.854Z"
+  },
+  "updatedAt": {
+    "$date": "2026-10-29T18:57:53.004Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6adb9e282b26bba6599f83e8"
+  },
+  "name": "Squalane Satin Whipped Body Butter",
+  "slug": "squalane-satin-whipped-body-butter",
+  "sku": "GM-PROD-007",
+  "brand": "GlowMatch Luxe",
+  "category": {
+    "$oid": "6adb9e282b26bba6599f83d9"
+  },
+  "categorySlug": "body-care",
+  "tagline": "Cushioning barrier recovery cream with marula butter & peptides",
+  "description": "Deeply restores parched skin with 100% plant squalane, shea butter, and firming botanical lipids for 48 hours of plush comfort.",
+  "price": 45,
+  "salePrice": 38,
+  "images": [
+    "https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&w=800&q=80",
+    "https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=800&q=80"
+  ],
+  "image": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=600&q=80",
+  "hoverImage": "https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=800&q=80",
+  "stock": 55,
+  "isActive": true,
+  "inStock": true,
+  "rating": 4.9,
+  "reviewCount": 284,
+  "badges": [
+    "Deep Hydration",
+    "Fast Absorbing"
+  ],
+  "shades": [],
+  "benefits": [
+    "Locks in hydration for up to 48 hours",
+    "Rich in ceramides and essential fatty acids",
+    "Subtle warm vanilla and almond blossom scent"
+  ],
+  "ingredients": "Butyrospermum Parkii Butter, Squalane, Sclerocarya Birrea Seed Oil, Ceramide NP.",
+  "howToUse": "Massage lavishly all over the body immediately following bathing.",
+  "isFeatured": true,
+  "isNewArrival": false,
+  "isTrending": true,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2026-10-23T17:49:28.854Z"
+  },
+  "updatedAt": {
+    "$date": "2026-10-29T18:57:53.010Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6adb9e282b26bba6599f83e9"
+  },
+  "name": "Invisible Veil Mineral Sun Serum SPF 50",
+  "slug": "invisible-veil-mineral-sun-serum-spf-50",
+  "sku": "GM-PROD-008",
+  "brand": "GlowMatch Luxe",
+  "category": {
+    "$oid": "6adb9e282b26bba6599f83da"
+  },
+  "categorySlug": "sun-care",
+  "tagline": "100% Non-nano zinc oxide with zero white cast and skin-blurring finish",
+  "description": "An undetectable fluid sunscreen that protects against UVA/UVB, blue light, and pollution while infusing skin with niacinamide and ectoin.",
+  "price": 40,
+  "salePrice": null,
+  "images": [
+    "https://images.unsplash.com/photo-1598440947619-2c35fc9aa908?auto=format&fit=crop&w=800&q=80",
+    "https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=800&q=80"
+  ],
+  "image": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=600&q=80",
+  "hoverImage": "https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=800&q=80",
+  "stock": 60,
+  "isActive": true,
+  "inStock": true,
+  "rating": 4.9,
+  "reviewCount": 340,
+  "badges": [
+    "Zero White Cast",
+    "Reef Safe",
+    "Broad Spectrum"
+  ],
+  "shades": [],
+  "benefits": [
+    "Silky fluid texture with invisible universal dry-down",
+    "Blocks blue light and atmospheric pollution",
+    "Dermatologist tested for hyper-sensitive skin"
+  ],
+  "ingredients": "Zinc Oxide (12%), Aqua, Isoamyl Laurate, Niacinamide, Ectoin, Pongamia Pinnata Seed Extract.",
+  "howToUse": "Shake well. Apply generously to face, neck, and chest 15 minutes before sun exposure.",
+  "isFeatured": true,
+  "isNewArrival": true,
+  "isTrending": false,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2026-10-23T17:49:28.854Z"
+  },
+  "updatedAt": {
+    "$date": "2026-10-29T18:57:53.017Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6adb9e282b26bba6599f83ea"
+  },
+  "name": "Bio-Cellulose Cryo-Glow Face Mask",
+  "slug": "bio-cellulose-cryo-glow-face-mask",
+  "sku": "GM-PROD-009",
+  "brand": "GlowMatch Luxe",
+  "category": {
+    "$oid": "6adb9e282b26bba6599f83db"
+  },
+  "categorySlug": "face-masks",
+  "tagline": "Instant plumping & depuffing hydrogel with snow mushroom extract",
+  "description": "Second-skin bio-cellulose sheet saturated in 28ml of probiotic serum to cool, drench, and visually lift dull skin in 15 minutes.",
+  "price": 40,
+  "salePrice": 34,
+  "images": [
+    "https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=800&q=80"
+  ],
+  "image": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=600&q=80",
+  "hoverImage": "https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=800&q=80",
+  "stock": 65,
+  "isActive": true,
+  "inStock": true,
+  "rating": 4.8,
+  "reviewCount": 156,
+  "badges": [
+    "Single Sheet Set of 4",
+    "Probiotic"
+  ],
+  "shades": [],
+  "benefits": [
+    "Delivers equivalent of half a serum bottle in one application",
+    "Cools skin temperature by 4.5°F immediately",
+    "Biodegradable fermented coconut fibers"
+  ],
+  "ingredients": "Tremella Fuciformis Extract, Bifida Ferment Lysate, Sodium Hyaluronate, Centella Asiatica.",
+  "howToUse": "Peel mesh backing, smooth over clean face, and relax for 15-20 minutes. Pat remaining serum into skin.",
+  "isFeatured": true,
+  "isNewArrival": false,
+  "isTrending": false,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2026-10-23T17:49:28.854Z"
+  },
+  "updatedAt": {
+    "$date": "2026-10-29T18:57:53.025Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6adb9e282b26bba6599f83eb"
+  },
+  "name": "Rose Quartz Sculpting Gua Sha & Buffer Brush",
+  "slug": "rose-quartz-sculpting-gua-sha-buffer-brush",
+  "sku": "GM-PROD-010",
+  "brand": "GlowMatch Luxe",
+  "category": {
+    "$oid": "6adb9e282b26bba6599f83de"
+  },
+  "categorySlug": "beauty-tools-accessories",
+  "tagline": "Artisan handcrafted gemstone tool and cruelty-free dense buffer",
+  "description": "Carved from authentic Brazilian grade-A rose quartz to stimulate lymphatic drainage and define facial contours, accompanied by our signature velvet complexion brush.",
+  "price": 45,
+  "salePrice": null,
+  "images": [
+    "https://images.unsplash.com/photo-1512496015851-a90fb38ba796?auto=format&fit=crop&w=800&q=80",
+    "https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=800&q=80"
+  ],
+  "image": "https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?auto=format&fit=crop&w=600&q=80",
+  "hoverImage": "https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=800&q=80",
+  "stock": 70,
+  "isActive": true,
+  "inStock": true,
+  "rating": 5,
+  "reviewCount": 198,
+  "badges": [
+    "100% Genuine Gemstone",
+    "Artisan Craft"
+  ],
+  "shades": [],
+  "benefits": [
+    "Eases facial tension and visibly sculpts cheekbones",
+    "Dense micro-fine synthetic bristles for streak-free foundation",
+    "Comes with vegan leather storage pouch"
+  ],
+  "ingredients": "Natural Rose Quartz Stone, Recycled Aluminum Ferrule, FSC Certified Wood Handle, PBT Bristles.",
+  "howToUse": "Apply 2-3 drops of facial oil. Glide Gua Sha at a 15-degree angle upward and outward along jawline and cheeks.",
+  "isFeatured": true,
+  "isNewArrival": false,
+  "isTrending": true,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2026-10-23T17:49:28.854Z"
+  },
+  "updatedAt": {
+    "$date": "2026-10-29T18:57:53.030Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6adb9e282b26bba6599f83ec"
+  },
+  "name": "Keratin Infusion 10-Free Nail Lacquer",
+  "slug": "keratin-infusion-10-free-nail-lacquer",
+  "sku": "GM-PROD-011",
+  "brand": "GlowMatch Luxe",
+  "category": {
+    "$oid": "6adb9e282b26bba6599f83dd"
+  },
+  "categorySlug": "nail-care",
+  "tagline": "Breathable, chip-resistant formula fortified with bamboo silica",
+  "description": "High-shine, salon-quality color that strengthens weakened nails with biotin and keratin while skipping formaldehyde, toluene, and 8 other harsh chemicals.",
+  "price": 22,
+  "salePrice": null,
+  "images": [
+    "https://images.unsplash.com/photo-1632345031435-8727f6897d53?auto=format&fit=crop&w=800&q=80",
+    "https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=800&q=80"
+  ],
+  "image": "https://images.unsplash.com/photo-1631730359585-38a4935cbec4?auto=format&fit=crop&w=600&q=80",
+  "hoverImage": "https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=800&q=80",
+  "stock": 75,
+  "isActive": true,
+  "inStock": true,
+  "rating": 4.7,
+  "reviewCount": 114,
+  "badges": [
+    "10-Free",
+    "Strengthening"
+  ],
+  "shades": [
+    {
+      "name": "Blush Silk",
+      "hex": "#F7E8EC"
+    },
+    {
+      "name": "Rose Petal",
+      "hex": "#E8A5B8"
+    },
+    {
+      "name": "Nude Almond",
+      "hex": "#DEC2A8"
+    },
+    {
+      "name": "Charcoal Noir",
+      "hex": "#30252A"
+    }
+  ],
+  "benefits": [
+    "7-day chip-resistant high gloss finish",
+    "Strengthens brittle nails with bamboo extract",
+    "Wide flat precision brush for clean single-stroke coverage"
+  ],
+  "ingredients": "Butyl Acetate, Ethyl Acetate, Nitrocellulose, Acetyl Tributyl Citrate, Bambusa Vulgaris Extract.",
+  "howToUse": "Apply base coat, two thin coats of lacquer, and finish with high-gloss top coat.",
+  "isFeatured": true,
+  "isNewArrival": true,
+  "isTrending": false,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2026-10-23T17:49:28.854Z"
+  },
+  "updatedAt": {
+    "$date": "2026-10-29T18:57:53.035Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6adcffecb9a9fae97d1b3a8c"
+  },
+  "name": "Rose Glow Lipstick",
+  "description": "A creamy lipstick for a radiant everyday look.",
+  "category": "Lips",
+  "price": 499,
+  "image": "https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=600&q=80",
+  "brand": "GlowMatch",
+  "rating": 4.5,
+  "stock": 24,
+  "createdAt": {
+    "$date": "2026-10-24T18:58:52.788Z"
+  },
+  "updatedAt": {
+    "$date": "2026-10-31T12:24:17.145Z"
+  },
+  "__v": 0,
+  "shadeSkinTones": "[\"Fair\", \"Light\", \"Medium\"]",
+  "shadeUndertones": "[\"Warm\", \"Neutral\"]",
+  "shadeHex": "#C52F68",
+  "shadeName": "Rose Pink"
+},
+{
+  "_id": {
+    "$oid": "6ae3691dad8f02e3d748011d"
+  },
+  "name": "Radiant Glow Foundation",
+  "slug": "radiant-glow-foundation",
+  "sku": "GM-SEED-radiant-glow-foundation",
+  "description": "Radiant Glow Foundation from GlowMatch. Add a touch of beauty to your everyday routine.",
+  "category": "Face",
+  "price": 199,
+  "image": "https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=600&q=80",
+  "brand": "GlowMatch",
+  "rating": 4.2,
+  "stock": 20,
+  "createdAt": {
+    "$date": "2026-10-29T15:41:17.992Z"
+  },
+  "updatedAt": {
+    "$date": "2026-10-29T18:57:53.044Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6ae3691ead8f02e3d748011e"
+  },
+  "name": "Velvet Matte Foundation",
+  "slug": "velvet-matte-foundation",
+  "sku": "GM-SEED-velvet-matte-foundation",
+  "description": "Velvet Matte Foundation from GlowMatch. Add a touch of beauty to your everyday routine.",
+  "category": "Face",
+  "price": 249,
+  "image": "https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=600&q=80",
+  "brand": "GlowMatch",
+  "rating": 4.3,
+  "stock": 25,
+  "createdAt": {
+    "$date": "2026-10-29T15:41:18.015Z"
+  },
+  "updatedAt": {
+    "$date": "2026-10-29T18:57:53.048Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6ae3691ead8f02e3d748011f"
+  },
+  "name": "Hydrating Face Primer",
+  "slug": "hydrating-face-primer",
+  "sku": "GM-SEED-hydrating-face-primer",
+  "description": "Hydrating Face Primer from GlowMatch. Add a touch of beauty to your everyday routine.",
+  "category": "Face",
+  "price": 299,
+  "image": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=600&q=80",
+  "brand": "GlowMatch",
+  "rating": 4.4,
+  "stock": 30,
+  "createdAt": {
+    "$date": "2026-10-29T15:41:18.024Z"
+  },
+  "updatedAt": {
+    "$date": "2026-10-29T18:57:53.052Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6ae3691ead8f02e3d7480120"
+  },
+  "name": "Soft Focus Concealer",
+  "slug": "soft-focus-concealer",
+  "sku": "GM-SEED-soft-focus-concealer",
+  "description": "Soft Focus Concealer from GlowMatch. Add a touch of beauty to your everyday routine.",
+  "category": "Face",
+  "price": 349,
+  "image": "https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=600&q=80",
+  "brand": "GlowMatch",
+  "rating": 4.5,
+  "stock": 35,
+  "createdAt": {
+    "$date": "2026-10-29T15:41:18.033Z"
+  },
+  "updatedAt": {
+    "$date": "2026-10-29T18:57:53.057Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6ae3691ead8f02e3d7480121"
+  },
+  "name": "Luminous Face Powder",
+  "slug": "luminous-face-powder",
+  "sku": "GM-SEED-luminous-face-powder",
+  "description": "Luminous Face Powder from GlowMatch. Add a touch of beauty to your everyday routine.",
+  "category": "Face",
+  "price": 399,
+  "image": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=600&q=80",
+  "brand": "GlowMatch",
+  "rating": 4.6000000000000005,
+  "stock": 40,
+  "createdAt": {
+    "$date": "2026-10-29T15:41:18.042Z"
+  },
+  "updatedAt": {
+    "$date": "2026-10-29T18:57:53.062Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6ae3691ead8f02e3d7480122"
+  },
+  "name": "Silky Setting Powder",
+  "slug": "silky-setting-powder",
+  "sku": "GM-SEED-silky-setting-powder",
+  "description": "Silky Setting Powder from GlowMatch. Add a touch of beauty to your everyday routine.",
+  "category": "Face",
+  "price": 449,
+  "image": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=600&q=80",
+  "brand": "GlowMatch",
+  "rating": 4.7,
+  "stock": 45,
+  "createdAt": {
+    "$date": "2026-10-29T15:41:18.048Z"
+  },
+  "updatedAt": {
+    "$date": "2026-10-29T18:57:53.065Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6ae3691ead8f02e3d7480123"
+  },
+  "name": "Cream Contour Stick",
+  "slug": "cream-contour-stick",
+  "sku": "GM-SEED-cream-contour-stick",
+  "description": "Cream Contour Stick from GlowMatch. Add a touch of beauty to your everyday routine.",
+  "category": "Face",
+  "price": 499,
+  "image": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=600&q=80",
+  "brand": "GlowMatch",
+  "rating": 4.8,
+  "stock": 50,
+  "createdAt": {
+    "$date": "2026-10-29T15:41:18.053Z"
+  },
+  "updatedAt": {
+    "$date": "2026-10-29T18:57:53.070Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6ae3691ead8f02e3d7480124"
+  },
+  "name": "Radiance Illuminator",
+  "slug": "radiance-illuminator",
+  "sku": "GM-SEED-radiance-illuminator",
+  "description": "Radiance Illuminator from GlowMatch. Add a touch of beauty to your everyday routine.",
+  "category": "Face",
+  "price": 549,
+  "image": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=600&q=80",
+  "brand": "GlowMatch",
+  "rating": 4.9,
+  "stock": 55,
+  "createdAt": {
+    "$date": "2026-10-29T15:41:18.059Z"
+  },
+  "updatedAt": {
+    "$date": "2026-10-29T18:57:53.076Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6ae3691ead8f02e3d7480125"
+  },
+  "name": "Blurring Makeup Base",
+  "slug": "blurring-makeup-base",
+  "sku": "GM-SEED-blurring-makeup-base",
+  "description": "Blurring Makeup Base from GlowMatch. Add a touch of beauty to your everyday routine.",
+  "category": "Face",
+  "price": 599,
+  "image": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=600&q=80",
+  "brand": "GlowMatch",
+  "rating": 4.2,
+  "stock": 60,
+  "createdAt": {
+    "$date": "2026-10-29T15:41:18.066Z"
+  },
+  "updatedAt": {
+    "$date": "2026-10-29T18:57:53.080Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6ae3691ead8f02e3d7480126"
+  },
+  "name": "Natural Finish BB Cream",
+  "slug": "natural-finish-bb-cream",
+  "sku": "GM-SEED-natural-finish-bb-cream",
+  "description": "Natural Finish BB Cream from GlowMatch. Add a touch of beauty to your everyday routine.",
+  "category": "Face",
+  "price": 649,
+  "image": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=600&q=80",
+  "brand": "GlowMatch",
+  "rating": 4.3,
+  "stock": 65,
+  "createdAt": {
+    "$date": "2026-10-29T15:41:18.072Z"
+  },
+  "updatedAt": {
+    "$date": "2026-10-29T18:57:53.085Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6ae3691ead8f02e3d7480127"
+  },
+  "name": "Velvet Kajal Pencil",
+  "slug": "velvet-kajal-pencil",
+  "sku": "GM-SEED-velvet-kajal-pencil",
+  "description": "Velvet Kajal Pencil from GlowMatch. Add a touch of beauty to your everyday routine.",
+  "category": "Eyes",
+  "price": 199,
+  "image": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=600&q=80",
+  "brand": "GlowMatch",
+  "rating": 4.2,
+  "stock": 20,
+  "createdAt": {
+    "$date": "2026-10-29T15:41:18.082Z"
+  },
+  "updatedAt": {
+    "$date": "2026-10-29T18:57:53.090Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6ae3691ead8f02e3d7480128"
+  },
+  "name": "Precision Liquid Eyeliner",
+  "slug": "precision-liquid-eyeliner",
+  "sku": "GM-SEED-precision-liquid-eyeliner",
+  "description": "Precision Liquid Eyeliner from GlowMatch. Add a touch of beauty to your everyday routine.",
+  "category": "Eyes",
+  "price": 249,
+  "image": "https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?auto=format&fit=crop&w=600&q=80",
+  "brand": "GlowMatch",
+  "rating": 4.3,
+  "stock": 25,
+  "createdAt": {
+    "$date": "2026-10-29T15:41:18.090Z"
+  },
+  "updatedAt": {
+    "$date": "2026-10-29T18:57:53.095Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6ae3691ead8f02e3d7480129"
+  },
+  "name": "Volume Boost Mascara",
+  "slug": "volume-boost-mascara",
+  "sku": "GM-SEED-volume-boost-mascara",
+  "description": "Volume Boost Mascara from GlowMatch. Add a touch of beauty to your everyday routine.",
+  "category": "Eyes",
+  "price": 299,
+  "image": "https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?auto=format&fit=crop&w=600&q=80",
+  "brand": "GlowMatch",
+  "rating": 4.4,
+  "stock": 30,
+  "createdAt": {
+    "$date": "2026-10-29T15:41:18.097Z"
+  },
+  "updatedAt": {
+    "$date": "2026-10-29T18:57:53.099Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6ae3691ead8f02e3d748012a"
+  },
+  "name": "Lengthening Mascara",
+  "slug": "lengthening-mascara",
+  "sku": "GM-SEED-lengthening-mascara",
+  "description": "Lengthening Mascara from GlowMatch. Add a touch of beauty to your everyday routine.",
+  "category": "Eyes",
+  "price": 349,
+  "image": "https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?auto=format&fit=crop&w=600&q=80",
+  "brand": "GlowMatch",
+  "rating": 4.5,
+  "stock": 35,
+  "createdAt": {
+    "$date": "2026-10-29T15:41:18.107Z"
+  },
+  "updatedAt": {
+    "$date": "2026-10-29T18:57:53.104Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6ae3691ead8f02e3d748012b"
+  },
+  "name": "Everyday Nude Eyeshadow Palette",
+  "slug": "everyday-nude-eyeshadow-palette",
+  "sku": "GM-SEED-everyday-nude-eyeshadow-palette",
+  "description": "Everyday Nude Eyeshadow Palette from GlowMatch. Add a touch of beauty to your everyday routine.",
+  "category": "Eyes",
+  "price": 399,
+  "image": "https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?auto=format&fit=crop&w=600&q=80",
+  "brand": "GlowMatch",
+  "rating": 4.6000000000000005,
+  "stock": 40,
+  "createdAt": {
+    "$date": "2026-10-29T15:41:18.115Z"
+  },
+  "updatedAt": {
+    "$date": "2026-10-29T18:57:53.109Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6ae3691ead8f02e3d748012c"
+  },
+  "name": "Rose Gold Eyeshadow Palette",
+  "slug": "rose-gold-eyeshadow-palette",
+  "sku": "GM-SEED-rose-gold-eyeshadow-palette",
+  "description": "Rose Gold Eyeshadow Palette from GlowMatch. Add a touch of beauty to your everyday routine.",
+  "category": "Eyes",
+  "price": 449,
+  "image": "https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?auto=format&fit=crop&w=600&q=80",
+  "brand": "GlowMatch",
+  "rating": 4.7,
+  "stock": 45,
+  "createdAt": {
+    "$date": "2026-10-29T15:41:18.121Z"
+  },
+  "updatedAt": {
+    "$date": "2026-10-29T18:57:53.113Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6ae3691ead8f02e3d748012d"
+  },
+  "name": "Brow Defining Pencil",
+  "slug": "brow-defining-pencil",
+  "sku": "GM-SEED-brow-defining-pencil",
+  "description": "Brow Defining Pencil from GlowMatch. Add a touch of beauty to your everyday routine.",
+  "category": "Eyes",
+  "price": 499,
+  "image": "https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?auto=format&fit=crop&w=600&q=80",
+  "brand": "GlowMatch",
+  "rating": 4.8,
+  "stock": 50,
+  "createdAt": {
+    "$date": "2026-10-29T15:41:18.128Z"
+  },
+  "updatedAt": {
+    "$date": "2026-10-29T18:57:53.118Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6ae3691ead8f02e3d748012e"
+  },
+  "name": "Clear Brow Gel",
+  "slug": "clear-brow-gel",
+  "sku": "GM-SEED-clear-brow-gel",
+  "description": "Clear Brow Gel from GlowMatch. Add a touch of beauty to your everyday routine.",
+  "category": "Eyes",
+  "price": 549,
+  "image": "https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?auto=format&fit=crop&w=600&q=80",
+  "brand": "GlowMatch",
+  "rating": 4.9,
+  "stock": 55,
+  "createdAt": {
+    "$date": "2026-10-29T15:41:18.135Z"
+  },
+  "updatedAt": {
+    "$date": "2026-10-29T18:57:53.121Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6ae3691ead8f02e3d748012f"
+  },
+  "name": "Shimmer Eyeshadow Stick",
+  "slug": "shimmer-eyeshadow-stick",
+  "sku": "GM-SEED-shimmer-eyeshadow-stick",
+  "description": "Shimmer Eyeshadow Stick from GlowMatch. Add a touch of beauty to your everyday routine.",
+  "category": "Eyes",
+  "price": 599,
+  "image": "https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?auto=format&fit=crop&w=600&q=80",
+  "brand": "GlowMatch",
+  "rating": 4.2,
+  "stock": 60,
+  "createdAt": {
+    "$date": "2026-10-29T15:41:18.143Z"
+  },
+  "updatedAt": {
+    "$date": "2026-10-29T18:57:53.126Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6ae3691ead8f02e3d7480130"
+  },
+  "name": "Waterproof Eye Pencil",
+  "slug": "waterproof-eye-pencil",
+  "sku": "GM-SEED-waterproof-eye-pencil",
+  "description": "Waterproof Eye Pencil from GlowMatch. Add a touch of beauty to your everyday routine.",
+  "category": "Eyes",
+  "price": 649,
+  "image": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=600&q=80",
+  "brand": "GlowMatch",
+  "rating": 4.3,
+  "stock": 65,
+  "createdAt": {
+    "$date": "2026-10-29T15:41:18.150Z"
+  },
+  "updatedAt": {
+    "$date": "2026-10-29T18:57:53.131Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6ae3691ead8f02e3d7480131"
+  },
+  "name": "Velvet Matte Lipstick",
+  "slug": "velvet-matte-lipstick",
+  "sku": "GM-SEED-velvet-matte-lipstick",
+  "description": "Velvet Matte Lipstick from GlowMatch. Add a touch of beauty to your everyday routine.",
+  "category": "Lips",
+  "price": 249,
+  "image": "https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=600&q=80",
+  "brand": "GlowMatch",
+  "rating": 4.3,
+  "stock": 25,
+  "createdAt": {
+    "$date": "2026-10-29T15:41:18.163Z"
+  },
+  "updatedAt": {
+    "$date": "2026-10-29T18:57:53.135Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6ae3691ead8f02e3d7480132"
+  },
+  "name": "Peach Nude Lipstick",
+  "slug": "peach-nude-lipstick",
+  "sku": "GM-SEED-peach-nude-lipstick",
+  "description": "Peach Nude Lipstick from GlowMatch. Add a touch of beauty to your everyday routine.",
+  "category": "Lips",
+  "price": 299,
+  "image": "https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=600&q=80",
+  "brand": "GlowMatch",
+  "rating": 4.4,
+  "stock": 30,
+  "createdAt": {
+    "$date": "2026-10-29T15:41:18.172Z"
+  },
+  "updatedAt": {
+    "$date": "2026-10-29T18:57:53.139Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6ae3691ead8f02e3d7480133"
+  },
+  "name": "Berry Bloom Lipstick",
+  "slug": "berry-bloom-lipstick",
+  "sku": "GM-SEED-berry-bloom-lipstick",
+  "description": "Berry Bloom Lipstick from GlowMatch. Add a touch of beauty to your everyday routine.",
+  "category": "Lips",
+  "price": 349,
+  "image": "https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=600&q=80",
+  "brand": "GlowMatch",
+  "rating": 4.5,
+  "stock": 35,
+  "createdAt": {
+    "$date": "2026-10-29T15:41:18.180Z"
+  },
+  "updatedAt": {
+    "$date": "2026-10-29T18:57:53.145Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6ae3691ead8f02e3d7480134"
+  },
+  "name": "Hydrating Lip Gloss",
+  "slug": "hydrating-lip-gloss",
+  "sku": "GM-SEED-hydrating-lip-gloss",
+  "description": "Hydrating Lip Gloss from GlowMatch. Add a touch of beauty to your everyday routine.",
+  "category": "Lips",
+  "price": 399,
+  "image": "https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=600&q=80",
+  "brand": "GlowMatch",
+  "rating": 4.6000000000000005,
+  "stock": 40,
+  "createdAt": {
+    "$date": "2026-10-29T15:41:18.188Z"
+  },
+  "updatedAt": {
+    "$date": "2026-10-29T18:57:53.149Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6ae3691ead8f02e3d7480135"
+  },
+  "name": "Rosewood Lip Liner",
+  "slug": "rosewood-lip-liner",
+  "sku": "GM-SEED-rosewood-lip-liner",
+  "description": "Rosewood Lip Liner from GlowMatch. Add a touch of beauty to your everyday routine.",
+  "category": "Lips",
+  "price": 449,
+  "image": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=600&q=80",
+  "brand": "GlowMatch",
+  "rating": 4.7,
+  "stock": 45,
+  "createdAt": {
+    "$date": "2026-10-29T15:41:18.196Z"
+  },
+  "updatedAt": {
+    "$date": "2026-10-29T18:57:53.152Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6ae3691ead8f02e3d7480136"
+  },
+  "name": "Plumping Lip Oil",
+  "slug": "plumping-lip-oil",
+  "sku": "GM-SEED-plumping-lip-oil",
+  "description": "Plumping Lip Oil from GlowMatch. Add a touch of beauty to your everyday routine.",
+  "category": "Lips",
+  "price": 499,
+  "image": "https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=600&q=80",
+  "brand": "GlowMatch",
+  "rating": 4.8,
+  "stock": 50,
+  "createdAt": {
+    "$date": "2026-10-29T15:41:18.201Z"
+  },
+  "updatedAt": {
+    "$date": "2026-10-29T18:57:53.157Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6ae3691ead8f02e3d7480137"
+  },
+  "name": "Tinted Lip Balm",
+  "slug": "tinted-lip-balm",
+  "sku": "GM-SEED-tinted-lip-balm",
+  "description": "Tinted Lip Balm from GlowMatch. Add a touch of beauty to your everyday routine.",
+  "category": "Lips",
+  "price": 549,
+  "image": "https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=600&q=80",
+  "brand": "GlowMatch",
+  "rating": 4.9,
+  "stock": 55,
+  "createdAt": {
+    "$date": "2026-10-29T15:41:18.206Z"
+  },
+  "updatedAt": {
+    "$date": "2026-10-29T18:57:53.164Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6ae3691ead8f02e3d7480138"
+  },
+  "name": "Liquid Matte Lip Color",
+  "slug": "liquid-matte-lip-color",
+  "sku": "GM-SEED-liquid-matte-lip-color",
+  "description": "Liquid Matte Lip Color from GlowMatch. Add a touch of beauty to your everyday routine.",
+  "category": "Lips",
+  "price": 599,
+  "image": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=600&q=80",
+  "brand": "GlowMatch",
+  "rating": 4.2,
+  "stock": 60,
+  "createdAt": {
+    "$date": "2026-10-29T15:41:18.212Z"
+  },
+  "updatedAt": {
+    "$date": "2026-10-29T18:57:53.168Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6ae3691ead8f02e3d7480139"
+  },
+  "name": "Cherry Shine Lip Gloss",
+  "slug": "cherry-shine-lip-gloss",
+  "sku": "GM-SEED-cherry-shine-lip-gloss",
+  "description": "Cherry Shine Lip Gloss from GlowMatch. Add a touch of beauty to your everyday routine.",
+  "category": "Lips",
+  "price": 649,
+  "image": "https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=600&q=80",
+  "brand": "GlowMatch",
+  "rating": 4.3,
+  "stock": 65,
+  "createdAt": {
+    "$date": "2026-10-29T15:41:18.217Z"
+  },
+  "updatedAt": {
+    "$date": "2026-10-29T18:57:53.172Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6ae3691ead8f02e3d748013a"
+  },
+  "name": "Vitamin C Brightening Serum",
+  "slug": "vitamin-c-brightening-serum",
+  "sku": "GM-SEED-vitamin-c-brightening-serum",
+  "description": "Vitamin C Brightening Serum from GlowMatch. Add a touch of beauty to your everyday routine.",
+  "category": "Skincare",
+  "price": 199,
+  "image": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=600&q=80",
+  "brand": "GlowMatch",
+  "rating": 4.2,
+  "stock": 20,
+  "createdAt": {
+    "$date": "2026-10-29T15:41:18.223Z"
+  },
+  "updatedAt": {
+    "$date": "2026-10-29T18:57:53.178Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6ae3691ead8f02e3d748013b"
+  },
+  "name": "Hyaluronic Hydration Serum",
+  "slug": "hyaluronic-hydration-serum",
+  "sku": "GM-SEED-hyaluronic-hydration-serum",
+  "description": "Hyaluronic Hydration Serum from GlowMatch. Add a touch of beauty to your everyday routine.",
+  "category": "Skincare",
+  "price": 249,
+  "image": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=600&q=80",
+  "brand": "GlowMatch",
+  "rating": 4.3,
+  "stock": 25,
+  "createdAt": {
+    "$date": "2026-10-29T15:41:18.230Z"
+  },
+  "updatedAt": {
+    "$date": "2026-10-29T18:57:53.182Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6ae3691ead8f02e3d748013c"
+  },
+  "name": "Gentle Daily Cleanser",
+  "slug": "gentle-daily-cleanser",
+  "sku": "GM-SEED-gentle-daily-cleanser",
+  "description": "Gentle Daily Cleanser from GlowMatch. Add a touch of beauty to your everyday routine.",
+  "category": "Skincare",
+  "price": 299,
+  "image": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=600&q=80",
+  "brand": "GlowMatch",
+  "rating": 4.4,
+  "stock": 30,
+  "createdAt": {
+    "$date": "2026-10-29T15:41:18.235Z"
+  },
+  "updatedAt": {
+    "$date": "2026-10-29T18:57:53.186Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6ae3691ead8f02e3d748013d"
+  },
+  "name": "Foaming Face Wash",
+  "slug": "foaming-face-wash",
+  "sku": "GM-SEED-foaming-face-wash",
+  "description": "Foaming Face Wash from GlowMatch. Add a touch of beauty to your everyday routine.",
+  "category": "Skincare",
+  "price": 349,
+  "image": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=600&q=80",
+  "brand": "GlowMatch",
+  "rating": 4.5,
+  "stock": 35,
+  "createdAt": {
+    "$date": "2026-10-29T15:41:18.242Z"
+  },
+  "updatedAt": {
+    "$date": "2026-10-29T18:57:53.189Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6ae3691ead8f02e3d748013e"
+  },
+  "name": "Barrier Repair Moisturizer",
+  "slug": "barrier-repair-moisturizer",
+  "sku": "GM-SEED-barrier-repair-moisturizer",
+  "description": "Barrier Repair Moisturizer from GlowMatch. Add a touch of beauty to your everyday routine.",
+  "category": "Skincare",
+  "price": 399,
+  "image": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=600&q=80",
+  "brand": "GlowMatch",
+  "rating": 4.6000000000000005,
+  "stock": 40,
+  "createdAt": {
+    "$date": "2026-10-29T15:41:18.248Z"
+  },
+  "updatedAt": {
+    "$date": "2026-10-29T18:57:53.195Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6ae3691ead8f02e3d748013f"
+  },
+  "name": "Overnight Renewal Cream",
+  "slug": "overnight-renewal-cream",
+  "sku": "GM-SEED-overnight-renewal-cream",
+  "description": "Overnight Renewal Cream from GlowMatch. Add a touch of beauty to your everyday routine.",
+  "category": "Skincare",
+  "price": 449,
+  "image": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=600&q=80",
+  "brand": "GlowMatch",
+  "rating": 4.7,
+  "stock": 45,
+  "createdAt": {
+    "$date": "2026-10-29T15:41:18.256Z"
+  },
+  "updatedAt": {
+    "$date": "2026-10-29T18:57:53.199Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6ae3691ead8f02e3d7480140"
+  },
+  "name": "Niacinamide Balancing Serum",
+  "slug": "niacinamide-balancing-serum",
+  "sku": "GM-SEED-niacinamide-balancing-serum",
+  "description": "Niacinamide Balancing Serum from GlowMatch. Add a touch of beauty to your everyday routine.",
+  "category": "Skincare",
+  "price": 499,
+  "image": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=600&q=80",
+  "brand": "GlowMatch",
+  "rating": 4.8,
+  "stock": 50,
+  "createdAt": {
+    "$date": "2026-10-29T15:41:18.264Z"
+  },
+  "updatedAt": {
+    "$date": "2026-10-29T18:57:53.203Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6ae3691ead8f02e3d7480141"
+  },
+  "name": "Gentle Exfoliating Toner",
+  "slug": "gentle-exfoliating-toner",
+  "sku": "GM-SEED-gentle-exfoliating-toner",
+  "description": "Gentle Exfoliating Toner from GlowMatch. Add a touch of beauty to your everyday routine.",
+  "category": "Skincare",
+  "price": 549,
+  "image": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=600&q=80",
+  "brand": "GlowMatch",
+  "rating": 4.9,
+  "stock": 55,
+  "createdAt": {
+    "$date": "2026-10-29T15:41:18.270Z"
+  },
+  "updatedAt": {
+    "$date": "2026-10-29T18:57:53.207Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6ae3691ead8f02e3d7480142"
+  },
+  "name": "Calming Aloe Gel",
+  "slug": "calming-aloe-gel",
+  "sku": "GM-SEED-calming-aloe-gel",
+  "description": "Calming Aloe Gel from GlowMatch. Add a touch of beauty to your everyday routine.",
+  "category": "Skincare",
+  "price": 599,
+  "image": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=600&q=80",
+  "brand": "GlowMatch",
+  "rating": 4.2,
+  "stock": 60,
+  "createdAt": {
+    "$date": "2026-10-29T15:41:18.276Z"
+  },
+  "updatedAt": {
+    "$date": "2026-10-29T18:57:53.213Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6ae3691ead8f02e3d7480143"
+  },
+  "name": "Radiance Facial Oil",
+  "slug": "radiance-facial-oil",
+  "sku": "GM-SEED-radiance-facial-oil",
+  "description": "Radiance Facial Oil from GlowMatch. Add a touch of beauty to your everyday routine.",
+  "category": "Skincare",
+  "price": 649,
+  "image": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=600&q=80",
+  "brand": "GlowMatch",
+  "rating": 4.3,
+  "stock": 65,
+  "createdAt": {
+    "$date": "2026-10-29T15:41:18.282Z"
+  },
+  "updatedAt": {
+    "$date": "2026-10-29T18:57:53.217Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6ae3691ead8f02e3d7480144"
+  },
+  "name": "Peach Blush Compact",
+  "slug": "peach-blush-compact",
+  "sku": "GM-SEED-peach-blush-compact",
+  "description": "Peach Blush Compact from GlowMatch. Add a touch of beauty to your everyday routine.",
+  "category": "Cheeks",
+  "price": 199,
+  "image": "https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=600&q=80",
+  "brand": "GlowMatch",
+  "rating": 4.2,
+  "stock": 20,
+  "createdAt": {
+    "$date": "2026-10-29T15:41:18.288Z"
+  },
+  "updatedAt": {
+    "$date": "2026-10-29T18:57:53.220Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6ae3691ead8f02e3d7480145"
+  },
+  "name": "Rose Petal Powder Blush",
+  "slug": "rose-petal-powder-blush",
+  "sku": "GM-SEED-rose-petal-powder-blush",
+  "description": "Rose Petal Powder Blush from GlowMatch. Add a touch of beauty to your everyday routine.",
+  "category": "Cheeks",
+  "price": 249,
+  "image": "https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=600&q=80",
+  "brand": "GlowMatch",
+  "rating": 4.3,
+  "stock": 25,
+  "createdAt": {
+    "$date": "2026-10-29T15:41:18.293Z"
+  },
+  "updatedAt": {
+    "$date": "2026-10-29T18:57:53.224Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6ae3691ead8f02e3d7480146"
+  },
+  "name": "Coral Cream Blush",
+  "slug": "coral-cream-blush",
+  "sku": "GM-SEED-coral-cream-blush",
+  "description": "Coral Cream Blush from GlowMatch. Add a touch of beauty to your everyday routine.",
+  "category": "Cheeks",
+  "price": 299,
+  "image": "https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=600&q=80",
+  "brand": "GlowMatch",
+  "rating": 4.4,
+  "stock": 30,
+  "createdAt": {
+    "$date": "2026-10-29T15:41:18.300Z"
+  },
+  "updatedAt": {
+    "$date": "2026-10-29T18:57:53.229Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6ae3691ead8f02e3d7480147"
+  },
+  "name": "Berry Cheek Tint",
+  "slug": "berry-cheek-tint",
+  "sku": "GM-SEED-berry-cheek-tint",
+  "description": "Berry Cheek Tint from GlowMatch. Add a touch of beauty to your everyday routine.",
+  "category": "Cheeks",
+  "price": 349,
+  "image": "https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=600&q=80",
+  "brand": "GlowMatch",
+  "rating": 4.5,
+  "stock": 35,
+  "createdAt": {
+    "$date": "2026-10-29T15:41:18.308Z"
+  },
+  "updatedAt": {
+    "$date": "2026-10-29T18:57:53.233Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6ae3691ead8f02e3d7480148"
+  },
+  "name": "Golden Hour Highlighter",
+  "slug": "golden-hour-highlighter",
+  "sku": "GM-SEED-golden-hour-highlighter",
+  "description": "Golden Hour Highlighter from GlowMatch. Add a touch of beauty to your everyday routine.",
+  "category": "Cheeks",
+  "price": 399,
+  "image": "https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=600&q=80",
+  "brand": "GlowMatch",
+  "rating": 4.6000000000000005,
+  "stock": 40,
+  "createdAt": {
+    "$date": "2026-10-29T15:41:18.315Z"
+  },
+  "updatedAt": {
+    "$date": "2026-10-29T18:57:53.237Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6ae3691ead8f02e3d7480149"
+  },
+  "name": "Champagne Glow Highlighter",
+  "slug": "champagne-glow-highlighter",
+  "sku": "GM-SEED-champagne-glow-highlighter",
+  "description": "Champagne Glow Highlighter from GlowMatch. Add a touch of beauty to your everyday routine.",
+  "category": "Cheeks",
+  "price": 449,
+  "image": "https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=600&q=80",
+  "brand": "GlowMatch",
+  "rating": 4.7,
+  "stock": 45,
+  "createdAt": {
+    "$date": "2026-10-29T15:41:18.320Z"
+  },
+  "updatedAt": {
+    "$date": "2026-10-29T18:57:53.241Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6ae3691ead8f02e3d748014a"
+  },
+  "name": "Soft Sculpt Bronzer",
+  "slug": "soft-sculpt-bronzer",
+  "sku": "GM-SEED-soft-sculpt-bronzer",
+  "description": "Soft Sculpt Bronzer from GlowMatch. Add a touch of beauty to your everyday routine.",
+  "category": "Cheeks",
+  "price": 499,
+  "image": "https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=600&q=80",
+  "brand": "GlowMatch",
+  "rating": 4.8,
+  "stock": 50,
+  "createdAt": {
+    "$date": "2026-10-29T15:41:18.324Z"
+  },
+  "updatedAt": {
+    "$date": "2026-10-29T18:57:53.247Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6ae3691ead8f02e3d748014b"
+  },
+  "name": "Warm Sand Bronzer",
+  "slug": "warm-sand-bronzer",
+  "sku": "GM-SEED-warm-sand-bronzer",
+  "description": "Warm Sand Bronzer from GlowMatch. Add a touch of beauty to your everyday routine.",
+  "category": "Cheeks",
+  "price": 549,
+  "image": "https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=600&q=80",
+  "brand": "GlowMatch",
+  "rating": 4.9,
+  "stock": 55,
+  "createdAt": {
+    "$date": "2026-10-29T15:41:18.329Z"
+  },
+  "updatedAt": {
+    "$date": "2026-10-29T18:57:53.250Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6ae3691ead8f02e3d748014c"
+  },
+  "name": "Dewy Liquid Blush",
+  "slug": "dewy-liquid-blush",
+  "sku": "GM-SEED-dewy-liquid-blush",
+  "description": "Dewy Liquid Blush from GlowMatch. Add a touch of beauty to your everyday routine.",
+  "category": "Cheeks",
+  "price": 599,
+  "image": "https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=600&q=80",
+  "brand": "GlowMatch",
+  "rating": 4.2,
+  "stock": 60,
+  "createdAt": {
+    "$date": "2026-10-29T15:41:18.333Z"
+  },
+  "updatedAt": {
+    "$date": "2026-10-29T18:57:53.253Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6ae3691ead8f02e3d748014d"
+  },
+  "name": "Pink Glow Blush Stick",
+  "slug": "pink-glow-blush-stick",
+  "sku": "GM-SEED-pink-glow-blush-stick",
+  "description": "Pink Glow Blush Stick from GlowMatch. Add a touch of beauty to your everyday routine.",
+  "category": "Cheeks",
+  "price": 649,
+  "image": "https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=600&q=80",
+  "brand": "GlowMatch",
+  "rating": 4.3,
+  "stock": 65,
+  "createdAt": {
+    "$date": "2026-10-29T15:41:18.340Z"
+  },
+  "updatedAt": {
+    "$date": "2026-10-29T18:57:53.258Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6ae3691ead8f02e3d748014e"
+  },
+  "name": "Classic Ruby Nail Polish",
+  "slug": "classic-ruby-nail-polish",
+  "sku": "GM-SEED-classic-ruby-nail-polish",
+  "description": "Classic Ruby Nail Polish from GlowMatch. Add a touch of beauty to your everyday routine.",
+  "category": "Nails",
+  "price": 199,
+  "image": "https://images.unsplash.com/photo-1631730359585-38a4935cbec4?auto=format&fit=crop&w=600&q=80",
+  "brand": "GlowMatch",
+  "rating": 4.2,
+  "stock": 20,
+  "createdAt": {
+    "$date": "2026-10-29T15:41:18.347Z"
+  },
+  "updatedAt": {
+    "$date": "2026-10-29T18:57:53.262Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6ae3691ead8f02e3d748014f"
+  },
+  "name": "Blush Pink Nail Lacquer",
+  "slug": "blush-pink-nail-lacquer",
+  "sku": "GM-SEED-blush-pink-nail-lacquer",
+  "description": "Blush Pink Nail Lacquer from GlowMatch. Add a touch of beauty to your everyday routine.",
+  "category": "Nails",
+  "price": 249,
+  "image": "https://images.unsplash.com/photo-1631730359585-38a4935cbec4?auto=format&fit=crop&w=600&q=80",
+  "brand": "GlowMatch",
+  "rating": 4.3,
+  "stock": 25,
+  "createdAt": {
+    "$date": "2026-10-29T15:41:18.354Z"
+  },
+  "updatedAt": {
+    "$date": "2026-10-29T18:57:53.266Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6ae3691ead8f02e3d7480150"
+  },
+  "name": "Nude Beige Nail Polish",
+  "slug": "nude-beige-nail-polish",
+  "sku": "GM-SEED-nude-beige-nail-polish",
+  "description": "Nude Beige Nail Polish from GlowMatch. Add a touch of beauty to your everyday routine.",
+  "category": "Nails",
+  "price": 299,
+  "image": "https://images.unsplash.com/photo-1631730359585-38a4935cbec4?auto=format&fit=crop&w=600&q=80",
+  "brand": "GlowMatch",
+  "rating": 4.4,
+  "stock": 30,
+  "createdAt": {
+    "$date": "2026-10-29T15:41:18.364Z"
+  },
+  "updatedAt": {
+    "$date": "2026-10-29T18:57:53.270Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6ae3691ead8f02e3d7480151"
+  },
+  "name": "Midnight Plum Nail Polish",
+  "slug": "midnight-plum-nail-polish",
+  "sku": "GM-SEED-midnight-plum-nail-polish",
+  "description": "Midnight Plum Nail Polish from GlowMatch. Add a touch of beauty to your everyday routine.",
+  "category": "Nails",
+  "price": 349,
+  "image": "https://images.unsplash.com/photo-1631730359585-38a4935cbec4?auto=format&fit=crop&w=600&q=80",
+  "brand": "GlowMatch",
+  "rating": 4.5,
+  "stock": 35,
+  "createdAt": {
+    "$date": "2026-10-29T15:41:18.374Z"
+  },
+  "updatedAt": {
+    "$date": "2026-10-29T18:57:53.276Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6ae3691ead8f02e3d7480152"
+  },
+  "name": "Glossy Top Coat",
+  "slug": "glossy-top-coat",
+  "sku": "GM-SEED-glossy-top-coat",
+  "description": "Glossy Top Coat from GlowMatch. Add a touch of beauty to your everyday routine.",
+  "category": "Nails",
+  "price": 399,
+  "image": "https://images.unsplash.com/photo-1631730359585-38a4935cbec4?auto=format&fit=crop&w=600&q=80",
+  "brand": "GlowMatch",
+  "rating": 4.6000000000000005,
+  "stock": 40,
+  "createdAt": {
+    "$date": "2026-10-29T15:41:18.380Z"
+  },
+  "updatedAt": {
+    "$date": "2026-10-29T18:57:53.281Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6ae3691ead8f02e3d7480153"
+  },
+  "name": "Strengthening Base Coat",
+  "slug": "strengthening-base-coat",
+  "sku": "GM-SEED-strengthening-base-coat",
+  "description": "Strengthening Base Coat from GlowMatch. Add a touch of beauty to your everyday routine.",
+  "category": "Nails",
+  "price": 449,
+  "image": "https://images.unsplash.com/photo-1631730359585-38a4935cbec4?auto=format&fit=crop&w=600&q=80",
+  "brand": "GlowMatch",
+  "rating": 4.7,
+  "stock": 45,
+  "createdAt": {
+    "$date": "2026-10-29T15:41:18.386Z"
+  },
+  "updatedAt": {
+    "$date": "2026-10-29T18:57:53.284Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6ae3691ead8f02e3d7480154"
+  },
+  "name": "Quick Dry Nail Polish",
+  "slug": "quick-dry-nail-polish",
+  "sku": "GM-SEED-quick-dry-nail-polish",
+  "description": "Quick Dry Nail Polish from GlowMatch. Add a touch of beauty to your everyday routine.",
+  "category": "Nails",
+  "price": 499,
+  "image": "https://images.unsplash.com/photo-1631730359585-38a4935cbec4?auto=format&fit=crop&w=600&q=80",
+  "brand": "GlowMatch",
+  "rating": 4.8,
+  "stock": 50,
+  "createdAt": {
+    "$date": "2026-10-29T15:41:18.395Z"
+  },
+  "updatedAt": {
+    "$date": "2026-10-29T18:57:53.289Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6ae3691ead8f02e3d7480155"
+  },
+  "name": "Rose Gold Nail Polish",
+  "slug": "rose-gold-nail-polish",
+  "sku": "GM-SEED-rose-gold-nail-polish",
+  "description": "Rose Gold Nail Polish from GlowMatch. Add a touch of beauty to your everyday routine.",
+  "category": "Nails",
+  "price": 549,
+  "image": "https://images.unsplash.com/photo-1631730359585-38a4935cbec4?auto=format&fit=crop&w=600&q=80",
+  "brand": "GlowMatch",
+  "rating": 4.9,
+  "stock": 55,
+  "createdAt": {
+    "$date": "2026-10-29T15:41:18.402Z"
+  },
+  "updatedAt": {
+    "$date": "2026-10-29T18:57:53.295Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6ae3691ead8f02e3d7480156"
+  },
+  "name": "Nail Growth Treatment",
+  "slug": "nail-growth-treatment",
+  "sku": "GM-SEED-nail-growth-treatment",
+  "description": "Nail Growth Treatment from GlowMatch. Add a touch of beauty to your everyday routine.",
+  "category": "Nails",
+  "price": 599,
+  "image": "https://images.unsplash.com/photo-1631730359585-38a4935cbec4?auto=format&fit=crop&w=600&q=80",
+  "brand": "GlowMatch",
+  "rating": 4.2,
+  "stock": 60,
+  "createdAt": {
+    "$date": "2026-10-29T15:41:18.409Z"
+  },
+  "updatedAt": {
+    "$date": "2026-10-29T18:57:53.298Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6ae3691ead8f02e3d7480157"
+  },
+  "name": "Gentle Nail Polish Remover",
+  "slug": "gentle-nail-polish-remover",
+  "sku": "GM-SEED-gentle-nail-polish-remover",
+  "description": "Gentle Nail Polish Remover from GlowMatch. Add a touch of beauty to your everyday routine.",
+  "category": "Nails",
+  "price": 649,
+  "image": "https://images.unsplash.com/photo-1631730359585-38a4935cbec4?auto=format&fit=crop&w=600&q=80",
+  "brand": "GlowMatch",
+  "rating": 4.3,
+  "stock": 65,
+  "createdAt": {
+    "$date": "2026-10-29T15:41:18.414Z"
+  },
+  "updatedAt": {
+    "$date": "2026-10-29T18:57:53.301Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6ae3691ead8f02e3d7480158"
+  },
+  "name": "Rose Bloom Eau de Parfum",
+  "slug": "rose-bloom-eau-de-parfum",
+  "sku": "GM-SEED-rose-bloom-eau-de-parfum",
+  "description": "Rose Bloom Eau de Parfum from GlowMatch. Add a touch of beauty to your everyday routine.",
+  "category": "Fragrance",
+  "price": 199,
+  "image": "https://images.unsplash.com/photo-1594035910387-fea47794261f?auto=format&fit=crop&w=600&q=80",
+  "brand": "GlowMatch",
+  "rating": 4.2,
+  "stock": 20,
+  "createdAt": {
+    "$date": "2026-10-29T15:41:18.419Z"
+  },
+  "updatedAt": {
+    "$date": "2026-10-29T18:57:53.304Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6ae3691ead8f02e3d7480159"
+  },
+  "name": "Vanilla Dreams Perfume",
+  "slug": "vanilla-dreams-perfume",
+  "sku": "GM-SEED-vanilla-dreams-perfume",
+  "description": "Vanilla Dreams Perfume from GlowMatch. Add a touch of beauty to your everyday routine.",
+  "category": "Fragrance",
+  "price": 249,
+  "image": "https://images.unsplash.com/photo-1541643600914-78b084683601?auto=format&fit=crop&w=600&q=80",
+  "brand": "GlowMatch",
+  "rating": 4.3,
+  "stock": 25,
+  "createdAt": {
+    "$date": "2026-10-29T15:41:18.426Z"
+  },
+  "updatedAt": {
+    "$date": "2026-10-29T18:57:53.309Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6ae3691ead8f02e3d748015a"
+  },
+  "name": "Citrus Breeze Eau de Toilette",
+  "slug": "citrus-breeze-eau-de-toilette",
+  "sku": "GM-SEED-citrus-breeze-eau-de-toilette",
+  "description": "Citrus Breeze Eau de Toilette from GlowMatch. Add a touch of beauty to your everyday routine.",
+  "category": "Fragrance",
+  "price": 299,
+  "image": "https://images.unsplash.com/photo-1541643600914-78b084683601?auto=format&fit=crop&w=600&q=80",
+  "brand": "GlowMatch",
+  "rating": 4.4,
+  "stock": 30,
+  "createdAt": {
+    "$date": "2026-10-29T15:41:18.431Z"
+  },
+  "updatedAt": {
+    "$date": "2026-10-29T18:57:53.313Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6ae3691ead8f02e3d748015b"
+  },
+  "name": "Midnight Jasmine Fragrance",
+  "slug": "midnight-jasmine-fragrance",
+  "sku": "GM-SEED-midnight-jasmine-fragrance",
+  "description": "Midnight Jasmine Fragrance from GlowMatch. Add a touch of beauty to your everyday routine.",
+  "category": "Fragrance",
+  "price": 349,
+  "image": "https://images.unsplash.com/photo-1594035910387-fea47794261f?auto=format&fit=crop&w=600&q=80",
+  "brand": "GlowMatch",
+  "rating": 4.5,
+  "stock": 35,
+  "createdAt": {
+    "$date": "2026-10-29T15:41:18.438Z"
+  },
+  "updatedAt": {
+    "$date": "2026-10-29T18:57:53.319Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6ae3691ead8f02e3d748015c"
+  },
+  "name": "Soft Musk Perfume",
+  "slug": "soft-musk-perfume",
+  "sku": "GM-SEED-soft-musk-perfume",
+  "description": "Soft Musk Perfume from GlowMatch. Add a touch of beauty to your everyday routine.",
+  "category": "Fragrance",
+  "price": 399,
+  "image": "https://images.unsplash.com/photo-1541643600914-78b084683601?auto=format&fit=crop&w=600&q=80",
+  "brand": "GlowMatch",
+  "rating": 4.6000000000000005,
+  "stock": 40,
+  "createdAt": {
+    "$date": "2026-10-29T15:41:18.445Z"
+  },
+  "updatedAt": {
+    "$date": "2026-10-29T18:57:53.322Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6ae3691ead8f02e3d748015d"
+  },
+  "name": "Floral Mist Body Spray",
+  "slug": "floral-mist-body-spray",
+  "sku": "GM-SEED-floral-mist-body-spray",
+  "description": "Floral Mist Body Spray from GlowMatch. Add a touch of beauty to your everyday routine.",
+  "category": "Fragrance",
+  "price": 449,
+  "image": "https://images.unsplash.com/photo-1594035910387-fea47794261f?auto=format&fit=crop&w=600&q=80",
+  "brand": "GlowMatch",
+  "rating": 4.7,
+  "stock": 45,
+  "createdAt": {
+    "$date": "2026-10-29T15:41:18.453Z"
+  },
+  "updatedAt": {
+    "$date": "2026-10-29T18:57:53.326Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6ae3691ead8f02e3d748015e"
+  },
+  "name": "Amber Woods Fragrance",
+  "slug": "amber-woods-fragrance",
+  "sku": "GM-SEED-amber-woods-fragrance",
+  "description": "Amber Woods Fragrance from GlowMatch. Add a touch of beauty to your everyday routine.",
+  "category": "Fragrance",
+  "price": 499,
+  "image": "https://images.unsplash.com/photo-1541643600914-78b084683601?auto=format&fit=crop&w=600&q=80",
+  "brand": "GlowMatch",
+  "rating": 4.8,
+  "stock": 50,
+  "createdAt": {
+    "$date": "2026-10-29T15:41:18.458Z"
+  },
+  "updatedAt": {
+    "$date": "2026-10-29T18:57:53.331Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6ae3691ead8f02e3d748015f"
+  },
+  "name": "Fresh Petals Perfume",
+  "slug": "fresh-petals-perfume",
+  "sku": "GM-SEED-fresh-petals-perfume",
+  "description": "Fresh Petals Perfume from GlowMatch. Add a touch of beauty to your everyday routine.",
+  "category": "Fragrance",
+  "price": 549,
+  "image": "https://images.unsplash.com/photo-1594035910387-fea47794261f?auto=format&fit=crop&w=600&q=80",
+  "brand": "GlowMatch",
+  "rating": 4.9,
+  "stock": 55,
+  "createdAt": {
+    "$date": "2026-10-29T15:41:18.464Z"
+  },
+  "updatedAt": {
+    "$date": "2026-10-29T18:57:53.335Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6ae3691ead8f02e3d7480160"
+  },
+  "name": "Ocean Whisper Fragrance",
+  "slug": "ocean-whisper-fragrance",
+  "sku": "GM-SEED-ocean-whisper-fragrance",
+  "description": "Ocean Whisper Fragrance from GlowMatch. Add a touch of beauty to your everyday routine.",
+  "category": "Fragrance",
+  "price": 599,
+  "image": "https://images.unsplash.com/photo-1541643600914-78b084683601?auto=format&fit=crop&w=600&q=80",
+  "brand": "GlowMatch",
+  "rating": 4.2,
+  "stock": 60,
+  "createdAt": {
+    "$date": "2026-10-29T15:41:18.469Z"
+  },
+  "updatedAt": {
+    "$date": "2026-10-29T18:57:53.338Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6ae3691ead8f02e3d7480161"
+  },
+  "name": "Sweet Peony Eau de Parfum",
+  "slug": "sweet-peony-eau-de-parfum",
+  "sku": "GM-SEED-sweet-peony-eau-de-parfum",
+  "description": "Sweet Peony Eau de Parfum from GlowMatch. Add a touch of beauty to your everyday routine.",
+  "category": "Fragrance",
+  "price": 649,
+  "image": "https://images.unsplash.com/photo-1594035910387-fea47794261f?auto=format&fit=crop&w=600&q=80",
+  "brand": "GlowMatch",
+  "rating": 4.3,
+  "stock": 65,
+  "createdAt": {
+    "$date": "2026-10-29T15:41:18.475Z"
+  },
+  "updatedAt": {
+    "$date": "2026-10-29T18:57:53.343Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6ae3691ead8f02e3d7480162"
+  },
+  "name": "Soft Blending Brush Set",
+  "slug": "soft-blending-brush-set",
+  "sku": "GM-SEED-soft-blending-brush-set",
+  "description": "Soft Blending Brush Set from GlowMatch. Add a touch of beauty to your everyday routine.",
+  "category": "Tools",
+  "price": 199,
+  "image": "https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?auto=format&fit=crop&w=600&q=80",
+  "brand": "GlowMatch",
+  "rating": 4.2,
+  "stock": 20,
+  "createdAt": {
+    "$date": "2026-10-29T15:41:18.481Z"
+  },
+  "updatedAt": {
+    "$date": "2026-10-29T18:57:53.348Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6ae3691ead8f02e3d7480163"
+  },
+  "name": "Precision Foundation Brush",
+  "slug": "precision-foundation-brush",
+  "sku": "GM-SEED-precision-foundation-brush",
+  "description": "Precision Foundation Brush from GlowMatch. Add a touch of beauty to your everyday routine.",
+  "category": "Tools",
+  "price": 249,
+  "image": "https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?auto=format&fit=crop&w=600&q=80",
+  "brand": "GlowMatch",
+  "rating": 4.3,
+  "stock": 25,
+  "createdAt": {
+    "$date": "2026-10-29T15:41:18.488Z"
+  },
+  "updatedAt": {
+    "$date": "2026-10-29T18:57:53.351Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6ae3691ead8f02e3d7480164"
+  },
+  "name": "Beauty Blender Sponge",
+  "slug": "beauty-blender-sponge",
+  "sku": "GM-SEED-beauty-blender-sponge",
+  "description": "Beauty Blender Sponge from GlowMatch. Add a touch of beauty to your everyday routine.",
+  "category": "Tools",
+  "price": 299,
+  "image": "https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?auto=format&fit=crop&w=600&q=80",
+  "brand": "GlowMatch",
+  "rating": 4.4,
+  "stock": 30,
+  "createdAt": {
+    "$date": "2026-10-29T15:41:18.494Z"
+  },
+  "updatedAt": {
+    "$date": "2026-10-29T18:57:53.355Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6ae3691ead8f02e3d7480165"
+  },
+  "name": "Rose Quartz Gua Sha",
+  "slug": "rose-quartz-gua-sha",
+  "sku": "GM-SEED-rose-quartz-gua-sha",
+  "description": "Rose Quartz Gua Sha from GlowMatch. Add a touch of beauty to your everyday routine.",
+  "category": "Tools",
+  "price": 349,
+  "image": "https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?auto=format&fit=crop&w=600&q=80",
+  "brand": "GlowMatch",
+  "rating": 4.5,
+  "stock": 35,
+  "createdAt": {
+    "$date": "2026-10-29T15:41:18.500Z"
+  },
+  "updatedAt": {
+    "$date": "2026-10-29T18:57:53.362Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6ae3691ead8f02e3d7480166"
+  },
+  "name": "Stainless Steel Facial Roller",
+  "slug": "stainless-steel-facial-roller",
+  "sku": "GM-SEED-stainless-steel-facial-roller",
+  "description": "Stainless Steel Facial Roller from GlowMatch. Add a touch of beauty to your everyday routine.",
+  "category": "Tools",
+  "price": 399,
+  "image": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=600&q=80",
+  "brand": "GlowMatch",
+  "rating": 4.6000000000000005,
+  "stock": 40,
+  "createdAt": {
+    "$date": "2026-10-29T15:41:18.508Z"
+  },
+  "updatedAt": {
+    "$date": "2026-10-29T18:57:53.366Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6ae3691ead8f02e3d7480167"
+  },
+  "name": "Professional Eyelash Curler",
+  "slug": "professional-eyelash-curler",
+  "sku": "GM-SEED-professional-eyelash-curler",
+  "description": "Professional Eyelash Curler from GlowMatch. Add a touch of beauty to your everyday routine.",
+  "category": "Tools",
+  "price": 449,
+  "image": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=600&q=80",
+  "brand": "GlowMatch",
+  "rating": 4.7,
+  "stock": 45,
+  "createdAt": {
+    "$date": "2026-10-29T15:41:18.516Z"
+  },
+  "updatedAt": {
+    "$date": "2026-10-29T18:57:53.373Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6ae3691ead8f02e3d7480168"
+  },
+  "name": "Angled Brow Brush",
+  "slug": "angled-brow-brush",
+  "sku": "GM-SEED-angled-brow-brush",
+  "description": "Angled Brow Brush from GlowMatch. Add a touch of beauty to your everyday routine.",
+  "category": "Tools",
+  "price": 499,
+  "image": "https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?auto=format&fit=crop&w=600&q=80",
+  "brand": "GlowMatch",
+  "rating": 4.8,
+  "stock": 50,
+  "createdAt": {
+    "$date": "2026-10-29T15:41:18.521Z"
+  },
+  "updatedAt": {
+    "$date": "2026-10-29T18:57:53.378Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6ae3691ead8f02e3d7480169"
+  },
+  "name": "Travel Makeup Brush Kit",
+  "slug": "travel-makeup-brush-kit",
+  "sku": "GM-SEED-travel-makeup-brush-kit",
+  "description": "Travel Makeup Brush Kit from GlowMatch. Add a touch of beauty to your everyday routine.",
+  "category": "Tools",
+  "price": 549,
+  "image": "https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?auto=format&fit=crop&w=600&q=80",
+  "brand": "GlowMatch",
+  "rating": 4.9,
+  "stock": 55,
+  "createdAt": {
+    "$date": "2026-10-29T15:41:18.528Z"
+  },
+  "updatedAt": {
+    "$date": "2026-10-29T18:57:53.384Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6ae3691ead8f02e3d748016a"
+  },
+  "name": "Reusable Makeup Remover Pads",
+  "slug": "reusable-makeup-remover-pads",
+  "sku": "GM-SEED-reusable-makeup-remover-pads",
+  "description": "Reusable Makeup Remover Pads from GlowMatch. Add a touch of beauty to your everyday routine.",
+  "category": "Tools",
+  "price": 599,
+  "image": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=600&q=80",
+  "brand": "GlowMatch",
+  "rating": 4.2,
+  "stock": 60,
+  "createdAt": {
+    "$date": "2026-10-29T15:41:18.534Z"
+  },
+  "updatedAt": {
+    "$date": "2026-10-29T18:57:53.388Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6ae3691ead8f02e3d748016b"
+  },
+  "name": "Compact Makeup Mirror",
+  "slug": "compact-makeup-mirror",
+  "sku": "GM-SEED-compact-makeup-mirror",
+  "description": "Compact Makeup Mirror from GlowMatch. Add a touch of beauty to your everyday routine.",
+  "category": "Tools",
+  "price": 649,
+  "image": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=600&q=80",
+  "brand": "GlowMatch",
+  "rating": 4.3,
+  "stock": 65,
+  "createdAt": {
+    "$date": "2026-10-29T15:41:18.540Z"
+  },
+  "updatedAt": {
+    "$date": "2026-10-29T18:57:53.395Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6ae3691ead8f02e3d748016c"
+  },
+  "name": "Nourishing Hair Shampoo",
+  "slug": "nourishing-hair-shampoo",
+  "sku": "GM-SEED-nourishing-hair-shampoo",
+  "description": "Nourishing Hair Shampoo from GlowMatch. Add a touch of beauty to your everyday routine.",
+  "category": "Haircare",
+  "price": 199,
+  "image": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=600&q=80",
+  "brand": "GlowMatch",
+  "rating": 4.2,
+  "stock": 20,
+  "createdAt": {
+    "$date": "2026-10-29T15:41:18.546Z"
+  },
+  "updatedAt": {
+    "$date": "2026-10-29T18:57:53.399Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6ae3691ead8f02e3d748016d"
+  },
+  "name": "Repairing Hair Conditioner",
+  "slug": "repairing-hair-conditioner",
+  "sku": "GM-SEED-repairing-hair-conditioner",
+  "description": "Repairing Hair Conditioner from GlowMatch. Add a touch of beauty to your everyday routine.",
+  "category": "Haircare",
+  "price": 249,
+  "image": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=600&q=80",
+  "brand": "GlowMatch",
+  "rating": 4.3,
+  "stock": 25,
+  "createdAt": {
+    "$date": "2026-10-29T15:41:18.553Z"
+  },
+  "updatedAt": {
+    "$date": "2026-10-29T18:57:53.403Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6ae3691ead8f02e3d748016e"
+  },
+  "name": "Argan Hair Serum",
+  "slug": "argan-hair-serum",
+  "sku": "GM-SEED-argan-hair-serum",
+  "description": "Argan Hair Serum from GlowMatch. Add a touch of beauty to your everyday routine.",
+  "category": "Haircare",
+  "price": 299,
+  "image": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=600&q=80",
+  "brand": "GlowMatch",
+  "rating": 4.4,
+  "stock": 30,
+  "createdAt": {
+    "$date": "2026-10-29T15:41:18.561Z"
+  },
+  "updatedAt": {
+    "$date": "2026-10-29T18:57:53.410Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6ae3691ead8f02e3d748016f"
+  },
+  "name": "Leave-In Conditioning Cream",
+  "slug": "leave-in-conditioning-cream",
+  "sku": "GM-SEED-leave-in-conditioning-cream",
+  "description": "Leave-In Conditioning Cream from GlowMatch. Add a touch of beauty to your everyday routine.",
+  "category": "Haircare",
+  "price": 349,
+  "image": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=600&q=80",
+  "brand": "GlowMatch",
+  "rating": 4.5,
+  "stock": 35,
+  "createdAt": {
+    "$date": "2026-10-29T15:41:18.567Z"
+  },
+  "updatedAt": {
+    "$date": "2026-10-29T18:57:53.415Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6ae3691ead8f02e3d7480170"
+  },
+  "name": "Frizz Control Hair Mask",
+  "slug": "frizz-control-hair-mask",
+  "sku": "GM-SEED-frizz-control-hair-mask",
+  "description": "Frizz Control Hair Mask from GlowMatch. Add a touch of beauty to your everyday routine.",
+  "category": "Haircare",
+  "price": 399,
+  "image": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=600&q=80",
+  "brand": "GlowMatch",
+  "rating": 4.6000000000000005,
+  "stock": 40,
+  "createdAt": {
+    "$date": "2026-10-29T15:41:18.571Z"
+  },
+  "updatedAt": {
+    "$date": "2026-10-29T18:57:53.419Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6ae3691ead8f02e3d7480171"
+  },
+  "name": "Volumizing Hair Mousse",
+  "slug": "volumizing-hair-mousse",
+  "sku": "GM-SEED-volumizing-hair-mousse",
+  "description": "Volumizing Hair Mousse from GlowMatch. Add a touch of beauty to your everyday routine.",
+  "category": "Haircare",
+  "price": 449,
+  "image": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=600&q=80",
+  "brand": "GlowMatch",
+  "rating": 4.7,
+  "stock": 45,
+  "createdAt": {
+    "$date": "2026-10-29T15:41:18.579Z"
+  },
+  "updatedAt": {
+    "$date": "2026-10-29T18:57:53.425Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6ae3691ead8f02e3d7480172"
+  },
+  "name": "Heat Protection Spray",
+  "slug": "heat-protection-spray",
+  "sku": "GM-SEED-heat-protection-spray",
+  "description": "Heat Protection Spray from GlowMatch. Add a touch of beauty to your everyday routine.",
+  "category": "Haircare",
+  "price": 499,
+  "image": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=600&q=80",
+  "brand": "GlowMatch",
+  "rating": 4.8,
+  "stock": 50,
+  "createdAt": {
+    "$date": "2026-10-29T15:41:18.586Z"
+  },
+  "updatedAt": {
+    "$date": "2026-10-29T18:57:53.430Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6ae3691ead8f02e3d7480173"
+  },
+  "name": "Scalp Care Shampoo",
+  "slug": "scalp-care-shampoo",
+  "sku": "GM-SEED-scalp-care-shampoo",
+  "description": "Scalp Care Shampoo from GlowMatch. Add a touch of beauty to your everyday routine.",
+  "category": "Haircare",
+  "price": 549,
+  "image": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=600&q=80",
+  "brand": "GlowMatch",
+  "rating": 4.9,
+  "stock": 55,
+  "createdAt": {
+    "$date": "2026-10-29T15:41:18.595Z"
+  },
+  "updatedAt": {
+    "$date": "2026-10-29T18:57:53.435Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6ae3691ead8f02e3d7480174"
+  },
+  "name": "Curl Defining Cream",
+  "slug": "curl-defining-cream",
+  "sku": "GM-SEED-curl-defining-cream",
+  "description": "Curl Defining Cream from GlowMatch. Add a touch of beauty to your everyday routine.",
+  "category": "Haircare",
+  "price": 599,
+  "image": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=600&q=80",
+  "brand": "GlowMatch",
+  "rating": 4.2,
+  "stock": 60,
+  "createdAt": {
+    "$date": "2026-10-29T15:41:18.600Z"
+  },
+  "updatedAt": {
+    "$date": "2026-10-29T18:57:53.442Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6ae3691ead8f02e3d7480175"
+  },
+  "name": "Nourishing Hair Oil",
+  "slug": "nourishing-hair-oil",
+  "sku": "GM-SEED-nourishing-hair-oil",
+  "description": "Nourishing Hair Oil from GlowMatch. Add a touch of beauty to your everyday routine.",
+  "category": "Haircare",
+  "price": 649,
+  "image": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=600&q=80",
+  "brand": "GlowMatch",
+  "rating": 4.3,
+  "stock": 65,
+  "createdAt": {
+    "$date": "2026-10-29T15:41:18.606Z"
+  },
+  "updatedAt": {
+    "$date": "2026-10-29T18:57:53.448Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6ae3691ead8f02e3d7480176"
+  },
+  "name": "Shea Butter Body Lotion",
+  "slug": "shea-butter-body-lotion",
+  "sku": "GM-SEED-shea-butter-body-lotion",
+  "description": "Shea Butter Body Lotion from GlowMatch. Add a touch of beauty to your everyday routine.",
+  "category": "Bath & Body",
+  "price": 199,
+  "image": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=600&q=80",
+  "brand": "GlowMatch",
+  "rating": 4.2,
+  "stock": 20,
+  "createdAt": {
+    "$date": "2026-10-29T15:41:18.612Z"
+  },
+  "updatedAt": {
+    "$date": "2026-10-29T18:57:53.452Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6ae3691ead8f02e3d7480177"
+  },
+  "name": "Rose Petal Body Wash",
+  "slug": "rose-petal-body-wash",
+  "sku": "GM-SEED-rose-petal-body-wash",
+  "description": "Rose Petal Body Wash from GlowMatch. Add a touch of beauty to your everyday routine.",
+  "category": "Bath & Body",
+  "price": 249,
+  "image": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=600&q=80",
+  "brand": "GlowMatch",
+  "rating": 4.3,
+  "stock": 25,
+  "createdAt": {
+    "$date": "2026-10-29T15:41:18.617Z"
+  },
+  "updatedAt": {
+    "$date": "2026-10-29T18:57:53.457Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6ae3691ead8f02e3d7480178"
+  },
+  "name": "Vanilla Body Butter",
+  "slug": "vanilla-body-butter",
+  "sku": "GM-SEED-vanilla-body-butter",
+  "description": "Vanilla Body Butter from GlowMatch. Add a touch of beauty to your everyday routine.",
+  "category": "Bath & Body",
+  "price": 299,
+  "image": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=600&q=80",
+  "brand": "GlowMatch",
+  "rating": 4.4,
+  "stock": 30,
+  "createdAt": {
+    "$date": "2026-10-29T15:41:18.622Z"
+  },
+  "updatedAt": {
+    "$date": "2026-10-29T18:57:53.463Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6ae3691ead8f02e3d7480179"
+  },
+  "name": "Gentle Exfoliating Body Scrub",
+  "slug": "gentle-exfoliating-body-scrub",
+  "sku": "GM-SEED-gentle-exfoliating-body-scrub",
+  "description": "Gentle Exfoliating Body Scrub from GlowMatch. Add a touch of beauty to your everyday routine.",
+  "category": "Bath & Body",
+  "price": 349,
+  "image": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=600&q=80",
+  "brand": "GlowMatch",
+  "rating": 4.5,
+  "stock": 35,
+  "createdAt": {
+    "$date": "2026-10-29T15:41:18.629Z"
+  },
+  "updatedAt": {
+    "$date": "2026-10-29T18:57:53.467Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6ae3691ead8f02e3d748017a"
+  },
+  "name": "Hydrating Hand Cream",
+  "slug": "hydrating-hand-cream",
+  "sku": "GM-SEED-hydrating-hand-cream",
+  "description": "Hydrating Hand Cream from GlowMatch. Add a touch of beauty to your everyday routine.",
+  "category": "Bath & Body",
+  "price": 399,
+  "image": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=600&q=80",
+  "brand": "GlowMatch",
+  "rating": 4.6000000000000005,
+  "stock": 40,
+  "createdAt": {
+    "$date": "2026-10-29T15:41:18.634Z"
+  },
+  "updatedAt": {
+    "$date": "2026-10-29T18:57:53.473Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6ae3691ead8f02e3d748017b"
+  },
+  "name": "Silky Body Mist",
+  "slug": "silky-body-mist",
+  "sku": "GM-SEED-silky-body-mist",
+  "description": "Silky Body Mist from GlowMatch. Add a touch of beauty to your everyday routine.",
+  "category": "Bath & Body",
+  "price": 449,
+  "image": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=600&q=80",
+  "brand": "GlowMatch",
+  "rating": 4.7,
+  "stock": 45,
+  "createdAt": {
+    "$date": "2026-10-29T15:41:18.639Z"
+  },
+  "updatedAt": {
+    "$date": "2026-10-29T18:57:53.478Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6ae3691ead8f02e3d748017c"
+  },
+  "name": "Nourishing Body Oil",
+  "slug": "nourishing-body-oil",
+  "sku": "GM-SEED-nourishing-body-oil",
+  "description": "Nourishing Body Oil from GlowMatch. Add a touch of beauty to your everyday routine.",
+  "category": "Bath & Body",
+  "price": 499,
+  "image": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=600&q=80",
+  "brand": "GlowMatch",
+  "rating": 4.8,
+  "stock": 50,
+  "createdAt": {
+    "$date": "2026-10-29T15:41:18.645Z"
+  },
+  "updatedAt": {
+    "$date": "2026-10-29T18:57:53.483Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6ae3691ead8f02e3d748017d"
+  },
+  "name": "Moisturizing Bath Bar",
+  "slug": "moisturizing-bath-bar",
+  "sku": "GM-SEED-moisturizing-bath-bar",
+  "description": "Moisturizing Bath Bar from GlowMatch. Add a touch of beauty to your everyday routine.",
+  "category": "Bath & Body",
+  "price": 549,
+  "image": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=600&q=80",
+  "brand": "GlowMatch",
+  "rating": 4.9,
+  "stock": 54,
+  "createdAt": {
+    "$date": "2026-10-29T15:41:18.650Z"
+  },
+  "updatedAt": {
+    "$date": "2026-10-31T12:24:17.156Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6ae3691ead8f02e3d748017e"
+  },
+  "name": "Refreshing Shower Gel",
+  "slug": "refreshing-shower-gel",
+  "sku": "GM-SEED-refreshing-shower-gel",
+  "description": "Refreshing Shower Gel from GlowMatch. Add a touch of beauty to your everyday routine.",
+  "category": "Bath & Body",
+  "price": 599,
+  "image": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=600&q=80",
+  "brand": "GlowMatch",
+  "rating": 4.2,
+  "stock": 59,
+  "createdAt": {
+    "$date": "2026-10-29T15:41:18.654Z"
+  },
+  "updatedAt": {
+    "$date": "2026-11-01T15:28:36.810Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6ae3691ead8f02e3d748017f"
+  },
+  "name": "Softening Foot Cream",
+  "slug": "softening-foot-cream",
+  "sku": "GM-SEED-softening-foot-cream",
+  "description": "Softening Foot Cream from GlowMatch. Add a touch of beauty to your everyday routine.",
+  "category": "Bath & Body",
+  "price": 649,
+  "image": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=600&q=80",
+  "brand": "GlowMatch",
+  "rating": 4.3,
+  "stock": 64,
+  "createdAt": {
+    "$date": "2026-10-29T15:41:18.658Z"
+  },
+  "updatedAt": {
+    "$date": "2026-11-01T15:28:36.775Z"
+  },
+  "__v": 0
+}]

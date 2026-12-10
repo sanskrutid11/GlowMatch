@@ -1,0 +1,268 @@
+.recommendations-page {
+  min-height: 100vh;
+  padding: 25px 6vw 70px;
+  background: linear-gradient(
+    135deg,
+    #fffaf8,
+    #fbedf1,
+    #fffdfb
+  );
+  color: #382b2c;
+}
+
+.recommendations-header {
+  max-width: 1200px;
+  margin: 0 auto 45px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.recommendations-back {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #805363;
+  font-size: 13px;
+}
+
+.recommendations-logo {
+  font-family: "Playfair Display", serif;
+  font-size: 27px;
+  color: #382b2c;
+}
+
+.recommendations-logo span {
+  color: #b65f72;
+}
+
+.recommendations-intro {
+  text-align: center;
+  max-width: 650px;
+  margin: 0 auto 45px;
+}
+
+.recommendations-icon {
+  width: 50px;
+  height: 50px;
+  margin: 0 auto 15px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  color: #a34f68;
+  background: #fbedf1;
+}
+
+.recommendations-intro > p {
+  color: #a45b70;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.recommendations-intro h1 {
+  font-family: "Playfair Display", serif;
+  font-size: clamp(32px, 5vw, 45px);
+  font-weight: 500;
+}
+
+.recommendations-intro h1 em {
+  color: #b65f72;
+}
+
+.recommendations-intro > span {
+  color: #827477;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.recommendations-refresh {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin: 22px auto 0;
+  padding: 11px 18px;
+  border: 1px solid #e8cbd4;
+  border-radius: 25px;
+  background: white;
+  color: #965469;
+  cursor: pointer;
+}
+
+.recommendations-refresh:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.recommendations-grid {
+  max-width: 1200px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 25px;
+}
+
+.recommendation-card {
+  overflow: hidden;
+  border: 1px solid #f0dce2;
+  border-radius: 16px;
+  background: white;
+  box-shadow: 0 10px 30px rgba(111, 62, 79, 0.06);
+}
+
+.recommendation-image {
+  position: relative;
+  height: 230px;
+  background: #fff4f7;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+}
+
+.recommendation-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.recommendation-no-image {
+  color: #b65f72;
+}
+
+.recommendation-score {
+  position: absolute;
+  top: 13px;
+  right: 13px;
+  padding: 7px 11px;
+  border-radius: 20px;
+  background: white;
+  color: #a34f68;
+  font-size: 11px;
+  font-weight: 700;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+}
+
+.recommendation-info {
+  padding: 20px;
+}
+
+.recommendation-info > small {
+  color: #a45b70;
+  font-size: 10px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.recommendation-info h3 {
+  margin: 9px 0 4px;
+  font-family: "Playfair Display", serif;
+  font-size: 21px;
+  font-weight: 500;
+}
+
+.recommendation-brand {
+  color: #927e84;
+  font-size: 12px;
+}
+
+.recommendation-price {
+  margin-top: 13px;
+  font-weight: 700;
+  color: #754653;
+}
+
+.recommendation-reasons {
+  margin-top: 18px;
+  padding: 13px;
+  border-radius: 10px;
+  background: #fff8fa;
+  color: #765662;
+  font-size: 12px;
+}
+
+.recommendation-reasons ul {
+  padding-left: 17px;
+  margin-bottom: 0;
+  line-height: 1.8;
+}
+
+.recommendation-actions {
+  margin-top: 17px;
+}
+
+.recommendation-actions button {
+  width: 100%;
+  min-height: 43px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  border: none;
+  border-radius: 8px;
+  background: #b65f72;
+  color: white;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.recommendation-actions button:hover {
+  background: #984b60;
+}
+
+.recommendations-message,
+.recommendations-error {
+  max-width: 650px;
+  margin: 25px auto;
+  padding: 20px;
+  border-radius: 12px;
+  text-align: center;
+  line-height: 1.7;
+  background: white;
+  border: 1px solid #f0dce2;
+  color: #765662;
+}
+
+.recommendations-error {
+  color: #934454;
+  background: #fff0f2;
+}
+
+.recommendations-message a {
+  color: #a34f68;
+  font-weight: 700;
+}
+
+@media (max-width: 900px) {
+  .recommendations-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .recommendations-page {
+    padding: 20px 14px 45px;
+  }
+
+  .recommendations-grid {
+    grid-template-columns: 1fr;
+  }
+}
+.makeup-kit-link {
+  text-align: center;
+  margin: 30px 0;
+}
+
+.makeup-kit-link a {
+  display: inline-block;
+  background: #bd6d8b;
+  color: white;
+  padding: 13px 24px;
+  border-radius: 9px;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.makeup-kit-link a:hover {
+  background: #a65375;
+}
