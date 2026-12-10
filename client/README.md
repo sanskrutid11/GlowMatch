@@ -161,8 +161,6 @@ GlowMatch uses MongoDB to store application data, including:
 - Orders
 - Reviews and ratings
 
-Sample product data can be inserted using the project's seed script, if available.
-
 ## 🔐 Security
 
 - Password hashing using bcrypt.
@@ -170,8 +168,6 @@ Sample product data can be inserted using the project's seed script, if availabl
 - Environment variables for sensitive credentials.
 - Protected admin routes.
 - Secure backend API configuration.
-
-Never upload actual `.env` files, API secrets, passwords or private credentials to GitHub.
 
 ---
 
